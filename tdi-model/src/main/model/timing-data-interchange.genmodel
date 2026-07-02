@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore"
+    xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" modelDirectory="/com.humanfactor.rw.timing.datainterchange/src"
+    editDirectory="/com.humanfactor.rw.timing.datainterchange.edit/src" editorDirectory="/com.humanfactor.rw.timing.datainterchange.editor/src"
+    modelPluginID="com.humanfactor.rw.timing.datainterchange" modelName="TimingDataInterchange"
+    editPluginClass="com.humanfactor.rw.timing.datainterchange.provider.TimingDataInterchangeEditPlugin"
+    editorPluginClass="com.humanfactor.rw.timing.datainterchange.presentation.TimingDataInterchangeEditorPlugin"
+    rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container" testSuiteClass="com.humanfactor.rw.timing.datainterchange.tests.TimingDataInterchangeAllTests"
+    importerID="org.eclipse.emf.importer.ecore" complianceLevel="8.0" copyrightFields="false"
+    editPluginID="com.humanfactor.rw.timing.datainterchange.edit" editorPluginID="com.humanfactor.rw.timing.datainterchange.editor"
+    operationReflection="true" importOrganizing="true">
+  <foreignModel>timing-data-interchange.ecore</foreignModel>
+  <genPackages prefix="TimingDataInterchange" basePackage="org.rowtown.rms" resource="XMI"
+      disposableProviderFactory="true" contentTypeIdentifier="tdi" fileExtensions="tdi"
+      ecorePackage="timing-data-interchange.ecore#/">
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//ResultsVersion">
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ResultsVersion/primary"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ResultsVersion/firstBackup"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ResultsVersion/secondBackup"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ResultsVersion/checked"/>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//MilestonePosition">
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//MilestonePosition/start"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//MilestonePosition/midcourse"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//MilestonePosition/finish"/>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//TimeContent">
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//TimeContent/timeOfDay"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//TimeContent/splitInterval"/>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//CaptureStatus">
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//CaptureStatus/expected"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//CaptureStatus/captured"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//CaptureStatus/untimed"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//CaptureStatus/unidentified"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//CaptureStatus/didNotStart"/>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//PublishStatus">
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//PublishStatus/unpublished"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//PublishStatus/provisional"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//PublishStatus/official"/>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//RaceStatus">
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//RaceStatus/official"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//RaceStatus/protested"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//RaceStatus/preliminary"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//RaceStatus/scratched"/>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//EligibilityStatus">
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//EligibilityStatus/eligible"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//EligibilityStatus/scratched"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//EligibilityStatus/disqualified"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//EligibilityStatus/exhibition"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//EligibilityStatus/excluded"/>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//TimingStatus">
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//TimingStatus/started"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//TimingStatus/finished"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//TimingStatus/didNotFinish"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//TimingStatus/didNotStart"/>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//ShellType">
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ShellType/single"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ShellType/pairWithCoxswain"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ShellType/pairWithoutCoxswain"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ShellType/double"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ShellType/fourWithCoxswain"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ShellType/fourWithoutCoxswain"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ShellType/quadWithCoxswain"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ShellType/quadWithoutCoxswain"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ShellType/eight"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ShellType/octuple"/>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//TimingMethod">
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//TimingMethod/splitFinish"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//TimingMethod/staggeredStart"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//TimingMethod/evenStart"/>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//Severity">
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//Severity/OK"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//Severity/INFO"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//Severity/WARNING"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//Severity/ERROR"/>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//PenaltyType">
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//PenaltyType/buoyViolation"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//PenaltyType/bridgeArch"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//PenaltyType/nonYield"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//PenaltyType/poorCrossing"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//PenaltyType/travelLane"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//PenaltyType/disregardForSafety"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//PenaltyType/unsportsmanlikeConduct"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//PenaltyType/severeCollision"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//PenaltyType/startOrder"/>
+    </genEnums>
+    <genDataTypes ecoreDataType="timing-data-interchange.ecore#//LocalDate"/>
+    <genDataTypes ecoreDataType="timing-data-interchange.ecore#//LocalTime"/>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//TimingRegatta">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingRegatta/timingStation"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingRegatta/timingRace"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingRegatta/penalty"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRegatta/regattaId"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRegatta/day"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRegatta/month"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRegatta/year"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRegatta/shortName"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//TimingStation">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingStation/crossing"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingStation/name"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingStation/raceCourseId"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingStation/milestoneId"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingStation/versionId"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingStation/position"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingStation/progressDistance"/>
+      <genFeatures property="None" notify="false" createChild="false" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingStation/timingRegatta"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//TimingRace">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingRace/timingRacingCrew"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/eventId"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/stageId"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/raceId"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/name"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/raceNumber"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/progressionRule"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/winningTime"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/timingMethod"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/status"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/shellType"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/scheduledDate"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/scheduledTime"/>
+      <genFeatures property="None" notify="false" createChild="false" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingRace/timingRegatta"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//TimingRacingCrew">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingRacingCrew/exception"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRacingCrew/bowOrLaneNumber"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRacingCrew/name"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRacingCrew/statusId"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRacingCrew/strokeName"/>
+      <genFeatures property="None" notify="false" createChild="false" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingRacingCrew/timingRace"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRacingCrew/comments"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRacingCrew/timingStatus"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRacingCrew/eligibilityStatus"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingRacingCrew/crossing"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingRacingCrew/penalty"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//Crossing">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//Crossing/identification"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//Crossing/timeCapture"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//Crossing/captureStatus"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//Crossing/publishStatus"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//Crossing/lastModifiedDate"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//Crossing/lastModifiedTime"/>
+    </genClasses>
+    <genClasses image="false" ecoreClass="timing-data-interchange.ecore#//CrewIdentifier">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//CrewIdentifier/id"/>
+      <genOperations ecoreOperation="timing-data-interchange.ecore#//CrewIdentifier/resolveRacingCrew"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//RaceCrewIdentifier">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//RaceCrewIdentifier/raceKey"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//RegattaCrewIdentifier">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//RegattaCrewIdentifier/regattaKey"/>
+    </genClasses>
+    <genClasses image="false" ecoreClass="timing-data-interchange.ecore#//Observation">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//Observation/created"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//Observation/comment"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//TimeCapture">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimeCapture/time"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimeCapture/timeContent"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//CrewIdentification">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//CrewIdentification/identifier"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//RegattaKey">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//RegattaKey/regattaId"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//RegattaKey/year"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//RegattaKey/month"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//RegattaKey/day"/>
+      <genOperations ecoreOperation="timing-data-interchange.ecore#//RegattaKey/isFullySpecified"/>
+      <genOperations ecoreOperation="timing-data-interchange.ecore#//RegattaKey/getId"/>
+      <genOperations ecoreOperation="timing-data-interchange.ecore#//RegattaKey/toRegattaNameString"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//RaceCourseKey">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//RaceCourseKey/raceCourseId"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//TimingMilestoneKey">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingMilestoneKey/milestoneId"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//TimingStationKey">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingStationKey/versionId"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//TimedRaceKey">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimedRaceKey/eventId"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimedRaceKey/stageId"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimedRaceKey/raceId"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//TimedRacingCrewKey">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimedRacingCrewKey/laneOrBowNumber"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//ResultsException">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//ResultsException/message"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//ResultsException/severity"/>
+      <genFeatures property="None" notify="false" createChild="false" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//ResultsException/timedRacingCrew"/>
+    </genClasses>
+    <genClasses ecoreClass="timing-data-interchange.ecore#//PenaltyAssessment">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//PenaltyAssessment/type"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//PenaltyAssessment/name"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//PenaltyAssessment/code"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//PenaltyAssessment/description"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//PenaltyAssessment/assessment"/>
+    </genClasses>
+  </genPackages>
+</genmodel:GenModel>
