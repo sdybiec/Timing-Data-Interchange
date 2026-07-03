@@ -1,0 +1,18 @@
+<project default="generateCode">
+    <target name="generateCode">
+        <emf.Ecore2Java 
+            model="${project.basedir}/model/YourModel.ecore" 
+            genModel="${project.basedir}/model/YourModel.genmodel" 
+            modelProject="${project.basedir}" 
+            modelProjectFragmentPath="src">
+            
+            <!-- Specific Generation Flags -->
+            <arg line="-model" />
+            <!-- 
+            <arg line="-edit" />
+            <arg line="-editor" />
+            <arg line="-forceOverwrite" />
+            -->
+        </emf.Ecore2Java>
+    </target>
+</project>
