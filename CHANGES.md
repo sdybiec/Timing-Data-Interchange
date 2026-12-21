@@ -20,5 +20,4 @@ Manager, so that TDI documents can be shared and synchronized through Vellum. Th
   `toRegattaNameString`, which were empty.
 - The genmodel's stale settings for `TimingRacingCrew.penalty` (shown as a child though it is a reference) are fixed.
 
-Documents written with 1.0.0 keep loading where a crossing's identification and time capture were serialized
-inside it; documents that kept them elsewhere in the resource need converting.
+Documents written with 1.0.0 have not been checked against 2.0.0; treat them as needing conversion.
