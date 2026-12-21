@@ -21,22 +21,22 @@ package org.rowtown.rms.tdi;
  */
 public interface RegattaCrewIdentifier extends CrewIdentifier {
 	/**
-	 * Returns the value of the '<em><b>Regatta Key</b></em>' reference.
+	 * Returns the value of the '<em><b>Regatta Key</b></em>' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the value of the '<em>Regatta Key</em>' reference.
+	 * @return the value of the '<em>Regatta Key</em>' containment reference.
 	 * @see #setRegattaKey(RegattaKey)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getRegattaCrewIdentifier_RegattaKey()
-	 * @model
+	 * @model containment="true"
 	 * @generated
 	 */
 	RegattaKey getRegattaKey();
 
 	/**
-	 * Sets the value of the '{@link org.rowtown.rms.tdi.RegattaCrewIdentifier#getRegattaKey <em>Regatta Key</em>}' reference.
+	 * Sets the value of the '{@link org.rowtown.rms.tdi.RegattaCrewIdentifier#getRegattaKey <em>Regatta Key</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @param value the new value of the '<em>Regatta Key</em>' reference.
+	 * @param value the new value of the '<em>Regatta Key</em>' containment reference.
 	 * @see #getRegattaKey()
 	 * @generated
 	 */

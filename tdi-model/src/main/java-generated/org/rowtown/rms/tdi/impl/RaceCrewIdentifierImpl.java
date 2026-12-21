@@ -3,6 +3,7 @@
 package org.rowtown.rms.tdi.impl;
 
 import org.eclipse.emf.common.notify.Notification;
+import org.eclipse.emf.common.notify.NotificationChain;
 
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.InternalEObject;
@@ -28,7 +29,7 @@ import org.rowtown.rms.tdi.TimingDataInterchangePackage;
  */
 public class RaceCrewIdentifierImpl extends CrewIdentifierImpl implements RaceCrewIdentifier {
 	/**
-	 * The cached value of the '{@link #getRaceKey() <em>Race Key</em>}' reference.
+	 * The cached value of the '{@link #getRaceKey() <em>Race Key</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @see #getRaceKey()
@@ -63,14 +64,6 @@ public class RaceCrewIdentifierImpl extends CrewIdentifierImpl implements RaceCr
 	 */
 	@Override
 	public TimedRaceKey getRaceKey() {
-		if (raceKey != null && raceKey.eIsProxy()) {
-			InternalEObject oldRaceKey = (InternalEObject)raceKey;
-			raceKey = (TimedRaceKey)eResolveProxy(oldRaceKey);
-			if (raceKey != oldRaceKey) {
-				if (eNotificationRequired())
-					eNotify(new ENotificationImpl(this, Notification.RESOLVE, TimingDataInterchangePackage.RACE_CREW_IDENTIFIER__RACE_KEY, oldRaceKey, raceKey));
-			}
-		}
 		return raceKey;
 	}
 
@@ -79,8 +72,14 @@ public class RaceCrewIdentifierImpl extends CrewIdentifierImpl implements RaceCr
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public TimedRaceKey basicGetRaceKey() {
-		return raceKey;
+	public NotificationChain basicSetRaceKey(TimedRaceKey newRaceKey, NotificationChain msgs) {
+		TimedRaceKey oldRaceKey = raceKey;
+		raceKey = newRaceKey;
+		if (eNotificationRequired()) {
+			ENotificationImpl notification = new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.RACE_CREW_IDENTIFIER__RACE_KEY, oldRaceKey, newRaceKey);
+			if (msgs == null) msgs = notification; else msgs.add(notification);
+		}
+		return msgs;
 	}
 
 	/**
@@ -90,10 +89,31 @@ public class RaceCrewIdentifierImpl extends CrewIdentifierImpl implements RaceCr
 	 */
 	@Override
 	public void setRaceKey(TimedRaceKey newRaceKey) {
-		TimedRaceKey oldRaceKey = raceKey;
-		raceKey = newRaceKey;
-		if (eNotificationRequired())
-			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.RACE_CREW_IDENTIFIER__RACE_KEY, oldRaceKey, raceKey));
+		if (newRaceKey != raceKey) {
+			NotificationChain msgs = null;
+			if (raceKey != null)
+				msgs = ((InternalEObject)raceKey).eInverseRemove(this, EOPPOSITE_FEATURE_BASE - TimingDataInterchangePackage.RACE_CREW_IDENTIFIER__RACE_KEY, null, msgs);
+			if (newRaceKey != null)
+				msgs = ((InternalEObject)newRaceKey).eInverseAdd(this, EOPPOSITE_FEATURE_BASE - TimingDataInterchangePackage.RACE_CREW_IDENTIFIER__RACE_KEY, null, msgs);
+			msgs = basicSetRaceKey(newRaceKey, msgs);
+			if (msgs != null) msgs.dispatch();
+		}
+		else if (eNotificationRequired())
+			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.RACE_CREW_IDENTIFIER__RACE_KEY, newRaceKey, newRaceKey));
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public NotificationChain eInverseRemove(InternalEObject otherEnd, int featureID, NotificationChain msgs) {
+		switch (featureID) {
+			case TimingDataInterchangePackage.RACE_CREW_IDENTIFIER__RACE_KEY:
+				return basicSetRaceKey(null, msgs);
+		}
+		return super.eInverseRemove(otherEnd, featureID, msgs);
 	}
 
 	/**
@@ -105,8 +125,7 @@ public class RaceCrewIdentifierImpl extends CrewIdentifierImpl implements RaceCr
 	public Object eGet(int featureID, boolean resolve, boolean coreType) {
 		switch (featureID) {
 			case TimingDataInterchangePackage.RACE_CREW_IDENTIFIER__RACE_KEY:
-				if (resolve) return getRaceKey();
-				return basicGetRaceKey();
+				return getRaceKey();
 		}
 		return super.eGet(featureID, resolve, coreType);
 	}

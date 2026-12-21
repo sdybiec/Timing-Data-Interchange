@@ -21,22 +21,22 @@ package org.rowtown.rms.tdi;
  */
 public interface CrewIdentification extends Observation {
 	/**
-	 * Returns the value of the '<em><b>Identifier</b></em>' reference.
+	 * Returns the value of the '<em><b>Identifier</b></em>' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the value of the '<em>Identifier</em>' reference.
+	 * @return the value of the '<em>Identifier</em>' containment reference.
 	 * @see #setIdentifier(CrewIdentifier)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getCrewIdentification_Identifier()
-	 * @model
+	 * @model containment="true"
 	 * @generated
 	 */
 	CrewIdentifier getIdentifier();
 
 	/**
-	 * Sets the value of the '{@link org.rowtown.rms.tdi.CrewIdentification#getIdentifier <em>Identifier</em>}' reference.
+	 * Sets the value of the '{@link org.rowtown.rms.tdi.CrewIdentification#getIdentifier <em>Identifier</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @param value the new value of the '<em>Identifier</em>' reference.
+	 * @param value the new value of the '<em>Identifier</em>' containment reference.
 	 * @see #getIdentifier()
 	 * @generated
 	 */

@@ -178,13 +178,22 @@ public interface TimingDataInterchangePackage extends EPackage {
 	int TIMING_STATION = 1;
 
 	/**
+	 * The feature id for the '<em><b>Id</b></em>' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int TIMING_STATION__ID = 0;
+
+	/**
 	 * The feature id for the '<em><b>Crossing</b></em>' containment reference list.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_STATION__CROSSING = 0;
+	int TIMING_STATION__CROSSING = 1;
 
 	/**
 	 * The feature id for the '<em><b>Name</b></em>' attribute.
@@ -193,7 +202,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_STATION__NAME = 1;
+	int TIMING_STATION__NAME = 2;
 
 	/**
 	 * The feature id for the '<em><b>Race Course Id</b></em>' attribute.
@@ -202,7 +211,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_STATION__RACE_COURSE_ID = 2;
+	int TIMING_STATION__RACE_COURSE_ID = 3;
 
 	/**
 	 * The feature id for the '<em><b>Milestone Id</b></em>' attribute.
@@ -211,7 +220,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_STATION__MILESTONE_ID = 3;
+	int TIMING_STATION__MILESTONE_ID = 4;
 
 	/**
 	 * The feature id for the '<em><b>Version Id</b></em>' attribute.
@@ -220,7 +229,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_STATION__VERSION_ID = 4;
+	int TIMING_STATION__VERSION_ID = 5;
 
 	/**
 	 * The feature id for the '<em><b>Position</b></em>' attribute.
@@ -229,7 +238,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_STATION__POSITION = 5;
+	int TIMING_STATION__POSITION = 6;
 
 	/**
 	 * The feature id for the '<em><b>Progress Distance</b></em>' attribute.
@@ -238,7 +247,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_STATION__PROGRESS_DISTANCE = 6;
+	int TIMING_STATION__PROGRESS_DISTANCE = 7;
 
 	/**
 	 * The feature id for the '<em><b>Timing Regatta</b></em>' container reference.
@@ -247,7 +256,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_STATION__TIMING_REGATTA = 7;
+	int TIMING_STATION__TIMING_REGATTA = 8;
 
 	/**
 	 * The number of structural features of the '<em>Timing Station</em>' class.
@@ -256,7 +265,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_STATION_FEATURE_COUNT = 8;
+	int TIMING_STATION_FEATURE_COUNT = 9;
 
 	/**
 	 * The number of operations of the '<em>Timing Station</em>' class.
@@ -278,13 +287,22 @@ public interface TimingDataInterchangePackage extends EPackage {
 	int TIMING_RACE = 2;
 
 	/**
+	 * The feature id for the '<em><b>Id</b></em>' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int TIMING_RACE__ID = 0;
+
+	/**
 	 * The feature id for the '<em><b>Timing Racing Crew</b></em>' containment reference list.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__TIMING_RACING_CREW = 0;
+	int TIMING_RACE__TIMING_RACING_CREW = 1;
 
 	/**
 	 * The feature id for the '<em><b>Event Id</b></em>' attribute.
@@ -293,7 +311,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__EVENT_ID = 1;
+	int TIMING_RACE__EVENT_ID = 2;
 
 	/**
 	 * The feature id for the '<em><b>Stage Id</b></em>' attribute.
@@ -302,7 +320,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__STAGE_ID = 2;
+	int TIMING_RACE__STAGE_ID = 3;
 
 	/**
 	 * The feature id for the '<em><b>Race Id</b></em>' attribute.
@@ -311,7 +329,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__RACE_ID = 3;
+	int TIMING_RACE__RACE_ID = 4;
 
 	/**
 	 * The feature id for the '<em><b>Name</b></em>' attribute.
@@ -320,7 +338,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__NAME = 4;
+	int TIMING_RACE__NAME = 5;
 
 	/**
 	 * The feature id for the '<em><b>Race Number</b></em>' attribute.
@@ -329,7 +347,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__RACE_NUMBER = 5;
+	int TIMING_RACE__RACE_NUMBER = 6;
 
 	/**
 	 * The feature id for the '<em><b>Progression Rule</b></em>' attribute.
@@ -338,7 +356,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__PROGRESSION_RULE = 6;
+	int TIMING_RACE__PROGRESSION_RULE = 7;
 
 	/**
 	 * The feature id for the '<em><b>Winning Time</b></em>' attribute.
@@ -347,7 +365,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__WINNING_TIME = 7;
+	int TIMING_RACE__WINNING_TIME = 8;
 
 	/**
 	 * The feature id for the '<em><b>Timing Method</b></em>' attribute.
@@ -356,7 +374,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__TIMING_METHOD = 8;
+	int TIMING_RACE__TIMING_METHOD = 9;
 
 	/**
 	 * The feature id for the '<em><b>Status</b></em>' attribute.
@@ -365,7 +383,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__STATUS = 9;
+	int TIMING_RACE__STATUS = 10;
 
 	/**
 	 * The feature id for the '<em><b>Shell Type</b></em>' attribute.
@@ -374,7 +392,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__SHELL_TYPE = 10;
+	int TIMING_RACE__SHELL_TYPE = 11;
 
 	/**
 	 * The feature id for the '<em><b>Scheduled Date</b></em>' attribute.
@@ -383,7 +401,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__SCHEDULED_DATE = 11;
+	int TIMING_RACE__SCHEDULED_DATE = 12;
 
 	/**
 	 * The feature id for the '<em><b>Scheduled Time</b></em>' attribute.
@@ -392,7 +410,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__SCHEDULED_TIME = 12;
+	int TIMING_RACE__SCHEDULED_TIME = 13;
 
 	/**
 	 * The feature id for the '<em><b>Timing Regatta</b></em>' container reference.
@@ -401,7 +419,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE__TIMING_REGATTA = 13;
+	int TIMING_RACE__TIMING_REGATTA = 14;
 
 	/**
 	 * The number of structural features of the '<em>Timing Race</em>' class.
@@ -410,7 +428,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 * @ordered
 	 */
-	int TIMING_RACE_FEATURE_COUNT = 14;
+	int TIMING_RACE_FEATURE_COUNT = 15;
 
 	/**
 	 * The number of operations of the '<em>Timing Race</em>' class.
@@ -559,7 +577,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	int CROSSING = 4;
 
 	/**
-	 * The feature id for the '<em><b>Identification</b></em>' reference.
+	 * The feature id for the '<em><b>Identification</b></em>' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -568,7 +586,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	int CROSSING__IDENTIFICATION = 0;
 
 	/**
-	 * The feature id for the '<em><b>Time Capture</b></em>' reference.
+	 * The feature id for the '<em><b>Time Capture</b></em>' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -696,7 +714,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	int RACE_CREW_IDENTIFIER__ID = CREW_IDENTIFIER__ID;
 
 	/**
-	 * The feature id for the '<em><b>Race Key</b></em>' reference.
+	 * The feature id for the '<em><b>Race Key</b></em>' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -751,7 +769,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	int REGATTA_CREW_IDENTIFIER__ID = CREW_IDENTIFIER__ID;
 
 	/**
-	 * The feature id for the '<em><b>Regatta Key</b></em>' reference.
+	 * The feature id for the '<em><b>Regatta Key</b></em>' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -925,7 +943,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 	int CREW_IDENTIFICATION__COMMENT = OBSERVATION__COMMENT;
 
 	/**
-	 * The feature id for the '<em><b>Identifier</b></em>' reference.
+	 * The feature id for the '<em><b>Identifier</b></em>' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -1992,6 +2010,17 @@ public interface TimingDataInterchangePackage extends EPackage {
 	EClass getTimingStation();
 
 	/**
+	 * Returns the meta object for the attribute '{@link org.rowtown.rms.tdi.TimingStation#getId <em>Id</em>}'.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the meta object for the attribute '<em>Id</em>'.
+	 * @see org.rowtown.rms.tdi.TimingStation#getId()
+	 * @see #getTimingStation()
+	 * @generated
+	 */
+	EAttribute getTimingStation_Id();
+
+	/**
 	 * Returns the meta object for the containment reference list '{@link org.rowtown.rms.tdi.TimingStation#getCrossing <em>Crossing</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -2088,6 +2117,17 @@ public interface TimingDataInterchangePackage extends EPackage {
 	 * @generated
 	 */
 	EClass getTimingRace();
+
+	/**
+	 * Returns the meta object for the attribute '{@link org.rowtown.rms.tdi.TimingRace#getId <em>Id</em>}'.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the meta object for the attribute '<em>Id</em>'.
+	 * @see org.rowtown.rms.tdi.TimingRace#getId()
+	 * @see #getTimingRace()
+	 * @generated
+	 */
+	EAttribute getTimingRace_Id();
 
 	/**
 	 * Returns the meta object for the containment reference list '{@link org.rowtown.rms.tdi.TimingRace#getTimingRacingCrew <em>Timing Racing Crew</em>}'.
@@ -2385,10 +2425,10 @@ public interface TimingDataInterchangePackage extends EPackage {
 	EClass getCrossing();
 
 	/**
-	 * Returns the meta object for the reference '{@link org.rowtown.rms.tdi.Crossing#getIdentification <em>Identification</em>}'.
+	 * Returns the meta object for the containment reference '{@link org.rowtown.rms.tdi.Crossing#getIdentification <em>Identification</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the meta object for the reference '<em>Identification</em>'.
+	 * @return the meta object for the containment reference '<em>Identification</em>'.
 	 * @see org.rowtown.rms.tdi.Crossing#getIdentification()
 	 * @see #getCrossing()
 	 * @generated
@@ -2396,10 +2436,10 @@ public interface TimingDataInterchangePackage extends EPackage {
 	EReference getCrossing_Identification();
 
 	/**
-	 * Returns the meta object for the reference '{@link org.rowtown.rms.tdi.Crossing#getTimeCapture <em>Time Capture</em>}'.
+	 * Returns the meta object for the containment reference '{@link org.rowtown.rms.tdi.Crossing#getTimeCapture <em>Time Capture</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the meta object for the reference '<em>Time Capture</em>'.
+	 * @return the meta object for the containment reference '<em>Time Capture</em>'.
 	 * @see org.rowtown.rms.tdi.Crossing#getTimeCapture()
 	 * @see #getCrossing()
 	 * @generated
@@ -2492,10 +2532,10 @@ public interface TimingDataInterchangePackage extends EPackage {
 	EClass getRaceCrewIdentifier();
 
 	/**
-	 * Returns the meta object for the reference '{@link org.rowtown.rms.tdi.RaceCrewIdentifier#getRaceKey <em>Race Key</em>}'.
+	 * Returns the meta object for the containment reference '{@link org.rowtown.rms.tdi.RaceCrewIdentifier#getRaceKey <em>Race Key</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the meta object for the reference '<em>Race Key</em>'.
+	 * @return the meta object for the containment reference '<em>Race Key</em>'.
 	 * @see org.rowtown.rms.tdi.RaceCrewIdentifier#getRaceKey()
 	 * @see #getRaceCrewIdentifier()
 	 * @generated
@@ -2513,10 +2553,10 @@ public interface TimingDataInterchangePackage extends EPackage {
 	EClass getRegattaCrewIdentifier();
 
 	/**
-	 * Returns the meta object for the reference '{@link org.rowtown.rms.tdi.RegattaCrewIdentifier#getRegattaKey <em>Regatta Key</em>}'.
+	 * Returns the meta object for the containment reference '{@link org.rowtown.rms.tdi.RegattaCrewIdentifier#getRegattaKey <em>Regatta Key</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the meta object for the reference '<em>Regatta Key</em>'.
+	 * @return the meta object for the containment reference '<em>Regatta Key</em>'.
 	 * @see org.rowtown.rms.tdi.RegattaCrewIdentifier#getRegattaKey()
 	 * @see #getRegattaCrewIdentifier()
 	 * @generated
@@ -2598,10 +2638,10 @@ public interface TimingDataInterchangePackage extends EPackage {
 	EClass getCrewIdentification();
 
 	/**
-	 * Returns the meta object for the reference '{@link org.rowtown.rms.tdi.CrewIdentification#getIdentifier <em>Identifier</em>}'.
+	 * Returns the meta object for the containment reference '{@link org.rowtown.rms.tdi.CrewIdentification#getIdentifier <em>Identifier</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the meta object for the reference '<em>Identifier</em>'.
+	 * @return the meta object for the containment reference '<em>Identifier</em>'.
 	 * @see org.rowtown.rms.tdi.CrewIdentification#getIdentifier()
 	 * @see #getCrewIdentification()
 	 * @generated
@@ -3177,6 +3217,14 @@ public interface TimingDataInterchangePackage extends EPackage {
 		EClass TIMING_STATION = eINSTANCE.getTimingStation();
 
 		/**
+		 * The meta object literal for the '<em><b>Id</b></em>' attribute feature.
+		 * <!-- begin-user-doc -->
+		 * <!-- end-user-doc -->
+		 * @generated
+		 */
+		EAttribute TIMING_STATION__ID = eINSTANCE.getTimingStation_Id();
+
+		/**
 		 * The meta object literal for the '<em><b>Crossing</b></em>' containment reference list feature.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
@@ -3249,6 +3297,14 @@ public interface TimingDataInterchangePackage extends EPackage {
 		 * @generated
 		 */
 		EClass TIMING_RACE = eINSTANCE.getTimingRace();
+
+		/**
+		 * The meta object literal for the '<em><b>Id</b></em>' attribute feature.
+		 * <!-- begin-user-doc -->
+		 * <!-- end-user-doc -->
+		 * @generated
+		 */
+		EAttribute TIMING_RACE__ID = eINSTANCE.getTimingRace_Id();
 
 		/**
 		 * The meta object literal for the '<em><b>Timing Racing Crew</b></em>' containment reference list feature.
@@ -3471,7 +3527,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 		EClass CROSSING = eINSTANCE.getCrossing();
 
 		/**
-		 * The meta object literal for the '<em><b>Identification</b></em>' reference feature.
+		 * The meta object literal for the '<em><b>Identification</b></em>' containment reference feature.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
 		 * @generated
@@ -3479,7 +3535,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 		EReference CROSSING__IDENTIFICATION = eINSTANCE.getCrossing_Identification();
 
 		/**
-		 * The meta object literal for the '<em><b>Time Capture</b></em>' reference feature.
+		 * The meta object literal for the '<em><b>Time Capture</b></em>' containment reference feature.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
 		 * @generated
@@ -3555,7 +3611,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 		EClass RACE_CREW_IDENTIFIER = eINSTANCE.getRaceCrewIdentifier();
 
 		/**
-		 * The meta object literal for the '<em><b>Race Key</b></em>' reference feature.
+		 * The meta object literal for the '<em><b>Race Key</b></em>' containment reference feature.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
 		 * @generated
@@ -3573,7 +3629,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 		EClass REGATTA_CREW_IDENTIFIER = eINSTANCE.getRegattaCrewIdentifier();
 
 		/**
-		 * The meta object literal for the '<em><b>Regatta Key</b></em>' reference feature.
+		 * The meta object literal for the '<em><b>Regatta Key</b></em>' containment reference feature.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
 		 * @generated
@@ -3643,7 +3699,7 @@ public interface TimingDataInterchangePackage extends EPackage {
 		EClass CREW_IDENTIFICATION = eINSTANCE.getCrewIdentification();
 
 		/**
-		 * The meta object literal for the '<em><b>Identifier</b></em>' reference feature.
+		 * The meta object literal for the '<em><b>Identifier</b></em>' containment reference feature.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
 		 * @generated

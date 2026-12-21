@@ -3,6 +3,7 @@
 package org.rowtown.rms.tdi.impl;
 
 import org.eclipse.emf.common.notify.Notification;
+import org.eclipse.emf.common.notify.NotificationChain;
 
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.InternalEObject;
@@ -28,7 +29,7 @@ import org.rowtown.rms.tdi.TimingDataInterchangePackage;
  */
 public class CrewIdentificationImpl extends ObservationImpl implements CrewIdentification {
 	/**
-	 * The cached value of the '{@link #getIdentifier() <em>Identifier</em>}' reference.
+	 * The cached value of the '{@link #getIdentifier() <em>Identifier</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @see #getIdentifier()
@@ -63,14 +64,6 @@ public class CrewIdentificationImpl extends ObservationImpl implements CrewIdent
 	 */
 	@Override
 	public CrewIdentifier getIdentifier() {
-		if (identifier != null && identifier.eIsProxy()) {
-			InternalEObject oldIdentifier = (InternalEObject)identifier;
-			identifier = (CrewIdentifier)eResolveProxy(oldIdentifier);
-			if (identifier != oldIdentifier) {
-				if (eNotificationRequired())
-					eNotify(new ENotificationImpl(this, Notification.RESOLVE, TimingDataInterchangePackage.CREW_IDENTIFICATION__IDENTIFIER, oldIdentifier, identifier));
-			}
-		}
 		return identifier;
 	}
 
@@ -79,8 +72,14 @@ public class CrewIdentificationImpl extends ObservationImpl implements CrewIdent
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public CrewIdentifier basicGetIdentifier() {
-		return identifier;
+	public NotificationChain basicSetIdentifier(CrewIdentifier newIdentifier, NotificationChain msgs) {
+		CrewIdentifier oldIdentifier = identifier;
+		identifier = newIdentifier;
+		if (eNotificationRequired()) {
+			ENotificationImpl notification = new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.CREW_IDENTIFICATION__IDENTIFIER, oldIdentifier, newIdentifier);
+			if (msgs == null) msgs = notification; else msgs.add(notification);
+		}
+		return msgs;
 	}
 
 	/**
@@ -90,10 +89,31 @@ public class CrewIdentificationImpl extends ObservationImpl implements CrewIdent
 	 */
 	@Override
 	public void setIdentifier(CrewIdentifier newIdentifier) {
-		CrewIdentifier oldIdentifier = identifier;
-		identifier = newIdentifier;
-		if (eNotificationRequired())
-			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.CREW_IDENTIFICATION__IDENTIFIER, oldIdentifier, identifier));
+		if (newIdentifier != identifier) {
+			NotificationChain msgs = null;
+			if (identifier != null)
+				msgs = ((InternalEObject)identifier).eInverseRemove(this, EOPPOSITE_FEATURE_BASE - TimingDataInterchangePackage.CREW_IDENTIFICATION__IDENTIFIER, null, msgs);
+			if (newIdentifier != null)
+				msgs = ((InternalEObject)newIdentifier).eInverseAdd(this, EOPPOSITE_FEATURE_BASE - TimingDataInterchangePackage.CREW_IDENTIFICATION__IDENTIFIER, null, msgs);
+			msgs = basicSetIdentifier(newIdentifier, msgs);
+			if (msgs != null) msgs.dispatch();
+		}
+		else if (eNotificationRequired())
+			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.CREW_IDENTIFICATION__IDENTIFIER, newIdentifier, newIdentifier));
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public NotificationChain eInverseRemove(InternalEObject otherEnd, int featureID, NotificationChain msgs) {
+		switch (featureID) {
+			case TimingDataInterchangePackage.CREW_IDENTIFICATION__IDENTIFIER:
+				return basicSetIdentifier(null, msgs);
+		}
+		return super.eInverseRemove(otherEnd, featureID, msgs);
 	}
 
 	/**
@@ -105,8 +125,7 @@ public class CrewIdentificationImpl extends ObservationImpl implements CrewIdent
 	public Object eGet(int featureID, boolean resolve, boolean coreType) {
 		switch (featureID) {
 			case TimingDataInterchangePackage.CREW_IDENTIFICATION__IDENTIFIER:
-				if (resolve) return getIdentifier();
-				return basicGetIdentifier();
+				return getIdentifier();
 		}
 		return super.eGet(featureID, resolve, coreType);
 	}

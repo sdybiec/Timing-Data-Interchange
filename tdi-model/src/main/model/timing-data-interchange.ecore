@@ -20,6 +20,7 @@
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="shortName" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="TimingStation">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="crossing" upperBound="-1"
         eType="#//Crossing" containment="true"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
@@ -35,20 +36,21 @@
         eOpposite="#//TimingRegatta/timingStation"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="TimingRace">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="timingRacingCrew" upperBound="-1"
         eType="#//TimingRacingCrew" containment="true" resolveProxies="false" eOpposite="#//TimingRacingCrew/timingRace"
         eKeys="#//TimingRacingCrew/bowOrLaneNumber"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="eventId" unique="false"
-        eType="ecore:EDataType http://www.eclipse.org/emf/2003/XMLType#//String"/>
+        eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="stageId" unique="false"
-        eType="ecore:EDataType http://www.eclipse.org/emf/2003/XMLType#//String"/>
+        eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="raceId" unique="false"
-        eType="ecore:EDataType http://www.eclipse.org/emf/2003/XMLType#//String"/>
-    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" unique="false" eType="ecore:EDataType http://www.eclipse.org/emf/2003/XMLType#//String"/>
+        eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" unique="false" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="raceNumber" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="progressionRule" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="winningTime" unique="false"
-        eType="ecore:EDataType http://www.eclipse.org/emf/2003/XMLType#//Long" unsettable="true"/>
+        eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong" unsettable="true"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="timingMethod" eType="#//TimingMethod"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="status" eType="#//RaceStatus"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="shellType" eType="#//ShellType"/>
@@ -61,10 +63,10 @@
     <eStructuralFeatures xsi:type="ecore:EReference" name="exception" upperBound="-1"
         eType="#//ResultsException" containment="true" eOpposite="#//ResultsException/timedRacingCrew"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="bowOrLaneNumber" unique="false"
-        eType="ecore:EDataType http://www.eclipse.org/emf/2003/XMLType#//Int"/>
-    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" unique="false" eType="ecore:EDataType http://www.eclipse.org/emf/2003/XMLType#//String"/>
+        eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" unique="false" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="statusId" unique="false"
-        eType="ecore:EDataType http://www.eclipse.org/emf/2003/XMLType#//String"/>
+        eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="strokeName" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="timingRace" eType="#//TimingRace"
         eOpposite="#//TimingRace/timingRacingCrew"/>
@@ -75,8 +77,10 @@
     <eStructuralFeatures xsi:type="ecore:EReference" name="penalty" eType="#//PenaltyAssessment"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="Crossing">
-    <eStructuralFeatures xsi:type="ecore:EReference" name="identification" eType="#//CrewIdentification"/>
-    <eStructuralFeatures xsi:type="ecore:EReference" name="timeCapture" eType="#//TimeCapture"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="identification" eType="#//CrewIdentification"
+        containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="timeCapture" eType="#//TimeCapture"
+        containment="true"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="captureStatus" eType="#//CaptureStatus"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="publishStatus" eType="#//PublishStatus"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="lastModifiedDate" unique="false"
@@ -84,14 +88,20 @@
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="lastModifiedTime" eType="#//LocalTime"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="CrewIdentifier" abstract="true">
-    <eOperations name="resolveRacingCrew" eType="#//TimingRacingCrew"/>
+    <eOperations name="resolveRacingCrew" eType="#//TimingRacingCrew">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="body" value="if (!(this instanceof org.rowtown.rms.tdi.RaceCrewIdentifier identifier) || identifier.getRaceKey() == null) {&#xA;	return null;&#xA;}&#xA;org.rowtown.rms.tdi.TimedRaceKey key = identifier.getRaceKey();&#xA;for (org.eclipse.emf.ecore.EObject root = this; root != null; root = root.eContainer()) {&#xA;	if (root instanceof org.rowtown.rms.tdi.TimingRegatta regatta) {&#xA;		for (org.rowtown.rms.tdi.TimingRace race : regatta.getTimingRace()) {&#xA;			if (java.util.Objects.equals(race.getEventId(), key.getEventId())&#xA;					&amp;&amp; java.util.Objects.equals(race.getStageId(), key.getStageId())&#xA;					&amp;&amp; java.util.Objects.equals(race.getRaceId(), key.getRaceId())) {&#xA;				for (org.rowtown.rms.tdi.TimingRacingCrew crew : race.getTimingRacingCrew()) {&#xA;					if (crew.getBowOrLaneNumber() == getId()) {&#xA;						return crew;&#xA;					}&#xA;				}&#xA;			}&#xA;		}&#xA;	}&#xA;}&#xA;return null;"/>
+      </eAnnotations>
+    </eOperations>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="RaceCrewIdentifier" eSuperTypes="#//CrewIdentifier">
-    <eStructuralFeatures xsi:type="ecore:EReference" name="raceKey" eType="#//TimedRaceKey"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="raceKey" eType="#//TimedRaceKey"
+        containment="true"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="RegattaCrewIdentifier" eSuperTypes="#//CrewIdentifier">
-    <eStructuralFeatures xsi:type="ecore:EReference" name="regattaKey" eType="#//RegattaKey"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="regattaKey" eType="#//RegattaKey"
+        containment="true"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="Observation" abstract="true">
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="created" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDate"/>
@@ -102,12 +112,25 @@
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="timeContent" eType="#//TimeContent"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="CrewIdentification" eSuperTypes="#//Observation">
-    <eStructuralFeatures xsi:type="ecore:EReference" name="identifier" eType="#//CrewIdentifier"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="identifier" eType="#//CrewIdentifier"
+        containment="true"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="RegattaKey">
-    <eOperations name="isFullySpecified" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
-    <eOperations name="getId" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
-    <eOperations name="toRegattaNameString" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eOperations name="isFullySpecified" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="body" value="return getRegattaId() != null &amp;&amp; !getRegattaId().isBlank() &amp;&amp; getYear() &gt; 0 &amp;&amp; getMonth() &gt; 0 &amp;&amp; getDay() &gt; 0;"/>
+      </eAnnotations>
+    </eOperations>
+    <eOperations name="getId" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="body" value="return getRegattaId() + &quot;-&quot; + String.format(&quot;%04d-%02d-%02d&quot;, getYear(), getMonth(), getDay());"/>
+      </eAnnotations>
+    </eOperations>
+    <eOperations name="toRegattaNameString" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="body" value="return getRegattaId() + &quot; (&quot; + String.format(&quot;%04d-%02d-%02d&quot;, getYear(), getMonth(), getDay()) + &quot;)&quot;;"/>
+      </eAnnotations>
+    </eOperations>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="regattaId" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="year" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="month" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
@@ -132,7 +155,7 @@
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="ResultsException">
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="message" unique="false"
-        eType="ecore:EDataType http://www.eclipse.org/emf/2003/XMLType#//String"/>
+        eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="severity" unique="false"
         eType="#//Severity" defaultValueLiteral="OK"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="timedRacingCrew" eType="#//TimingRacingCrew"
@@ -152,6 +175,7 @@
   <eClassifiers xsi:type="ecore:EEnum" name="TimeContent">
     <eLiterals name="timeOfDay"/>
     <eLiterals name="splitInterval" value="1"/>
+    <eLiterals name="elapsed" value="2"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EEnum" name="CaptureStatus">
     <eLiterals name="expected"/>
@@ -207,8 +231,18 @@
     <eLiterals name="WARNING" value="2"/>
     <eLiterals name="ERROR" value="3"/>
   </eClassifiers>
-  <eClassifiers xsi:type="ecore:EDataType" name="LocalDate" instanceClassName="java.time.LocalDate"/>
-  <eClassifiers xsi:type="ecore:EDataType" name="LocalTime" instanceClassName="java.time.LocalTime"/>
+  <eClassifiers xsi:type="ecore:EDataType" name="LocalDate" instanceClassName="java.time.LocalDate">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="create" value="return it == null || it.isEmpty() ? null : java.time.LocalDate.parse(it);"/>
+      <details key="convert" value="return it == null ? null : it.toString();"/>
+    </eAnnotations>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EDataType" name="LocalTime" instanceClassName="java.time.LocalTime">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="create" value="return it == null || it.isEmpty() ? null : java.time.LocalTime.parse(it);"/>
+      <details key="convert" value="return it == null ? null : it.toString();"/>
+    </eAnnotations>
+  </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="PenaltyAssessment">
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="type" eType="#//PenaltyType"/>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>

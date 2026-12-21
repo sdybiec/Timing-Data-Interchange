@@ -231,9 +231,7 @@ public class RegattaKeyImpl extends MinimalEObjectImpl.Container implements Rega
 	 */
 	@Override
 	public boolean isFullySpecified() {
-		// TODO: implement this method
-		// Ensure that you remove @generated or mark it @generated NOT
-		throw new UnsupportedOperationException();
+		return getRegattaId() != null && !getRegattaId().isBlank() && getYear() > 0 && getMonth() > 0 && getDay() > 0;
 	}
 
 	/**
@@ -243,9 +241,7 @@ public class RegattaKeyImpl extends MinimalEObjectImpl.Container implements Rega
 	 */
 	@Override
 	public String getId() {
-		// TODO: implement this method
-		// Ensure that you remove @generated or mark it @generated NOT
-		throw new UnsupportedOperationException();
+		return getRegattaId() + "-" + String.format("%04d-%02d-%02d", getYear(), getMonth(), getDay());
 	}
 
 	/**
@@ -255,9 +251,7 @@ public class RegattaKeyImpl extends MinimalEObjectImpl.Container implements Rega
 	 */
 	@Override
 	public String toRegattaNameString() {
-		// TODO: implement this method
-		// Ensure that you remove @generated or mark it @generated NOT
-		throw new UnsupportedOperationException();
+		return getRegattaId() + " (" + String.format("%04d-%02d-%02d", getYear(), getMonth(), getDay()) + ")";
 	}
 
 	/**

@@ -30,7 +30,7 @@ public interface ResultsException extends EObject {
 	 * @return the value of the '<em>Message</em>' attribute.
 	 * @see #setMessage(String)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getResultsException_Message()
-	 * @model unique="false" dataType="org.eclipse.emf.ecore.xml.type.String"
+	 * @model unique="false"
 	 * @generated
 	 */
 	String getMessage();

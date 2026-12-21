@@ -6,6 +6,7 @@ import java.time.LocalDate;
 import java.time.LocalTime;
 
 import org.eclipse.emf.common.notify.Notification;
+import org.eclipse.emf.common.notify.NotificationChain;
 
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.InternalEObject;
@@ -40,7 +41,7 @@ import org.rowtown.rms.tdi.TimingDataInterchangePackage;
  */
 public class CrossingImpl extends MinimalEObjectImpl.Container implements Crossing {
 	/**
-	 * The cached value of the '{@link #getIdentification() <em>Identification</em>}' reference.
+	 * The cached value of the '{@link #getIdentification() <em>Identification</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @see #getIdentification()
@@ -50,7 +51,7 @@ public class CrossingImpl extends MinimalEObjectImpl.Container implements Crossi
 	protected CrewIdentification identification;
 
 	/**
-	 * The cached value of the '{@link #getTimeCapture() <em>Time Capture</em>}' reference.
+	 * The cached value of the '{@link #getTimeCapture() <em>Time Capture</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @see #getTimeCapture()
@@ -165,14 +166,6 @@ public class CrossingImpl extends MinimalEObjectImpl.Container implements Crossi
 	 */
 	@Override
 	public CrewIdentification getIdentification() {
-		if (identification != null && identification.eIsProxy()) {
-			InternalEObject oldIdentification = (InternalEObject)identification;
-			identification = (CrewIdentification)eResolveProxy(oldIdentification);
-			if (identification != oldIdentification) {
-				if (eNotificationRequired())
-					eNotify(new ENotificationImpl(this, Notification.RESOLVE, TimingDataInterchangePackage.CROSSING__IDENTIFICATION, oldIdentification, identification));
-			}
-		}
 		return identification;
 	}
 
@@ -181,8 +174,14 @@ public class CrossingImpl extends MinimalEObjectImpl.Container implements Crossi
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public CrewIdentification basicGetIdentification() {
-		return identification;
+	public NotificationChain basicSetIdentification(CrewIdentification newIdentification, NotificationChain msgs) {
+		CrewIdentification oldIdentification = identification;
+		identification = newIdentification;
+		if (eNotificationRequired()) {
+			ENotificationImpl notification = new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.CROSSING__IDENTIFICATION, oldIdentification, newIdentification);
+			if (msgs == null) msgs = notification; else msgs.add(notification);
+		}
+		return msgs;
 	}
 
 	/**
@@ -192,10 +191,17 @@ public class CrossingImpl extends MinimalEObjectImpl.Container implements Crossi
 	 */
 	@Override
 	public void setIdentification(CrewIdentification newIdentification) {
-		CrewIdentification oldIdentification = identification;
-		identification = newIdentification;
-		if (eNotificationRequired())
-			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.CROSSING__IDENTIFICATION, oldIdentification, identification));
+		if (newIdentification != identification) {
+			NotificationChain msgs = null;
+			if (identification != null)
+				msgs = ((InternalEObject)identification).eInverseRemove(this, EOPPOSITE_FEATURE_BASE - TimingDataInterchangePackage.CROSSING__IDENTIFICATION, null, msgs);
+			if (newIdentification != null)
+				msgs = ((InternalEObject)newIdentification).eInverseAdd(this, EOPPOSITE_FEATURE_BASE - TimingDataInterchangePackage.CROSSING__IDENTIFICATION, null, msgs);
+			msgs = basicSetIdentification(newIdentification, msgs);
+			if (msgs != null) msgs.dispatch();
+		}
+		else if (eNotificationRequired())
+			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.CROSSING__IDENTIFICATION, newIdentification, newIdentification));
 	}
 
 	/**
@@ -205,14 +211,6 @@ public class CrossingImpl extends MinimalEObjectImpl.Container implements Crossi
 	 */
 	@Override
 	public TimeCapture getTimeCapture() {
-		if (timeCapture != null && timeCapture.eIsProxy()) {
-			InternalEObject oldTimeCapture = (InternalEObject)timeCapture;
-			timeCapture = (TimeCapture)eResolveProxy(oldTimeCapture);
-			if (timeCapture != oldTimeCapture) {
-				if (eNotificationRequired())
-					eNotify(new ENotificationImpl(this, Notification.RESOLVE, TimingDataInterchangePackage.CROSSING__TIME_CAPTURE, oldTimeCapture, timeCapture));
-			}
-		}
 		return timeCapture;
 	}
 
@@ -221,8 +219,14 @@ public class CrossingImpl extends MinimalEObjectImpl.Container implements Crossi
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public TimeCapture basicGetTimeCapture() {
-		return timeCapture;
+	public NotificationChain basicSetTimeCapture(TimeCapture newTimeCapture, NotificationChain msgs) {
+		TimeCapture oldTimeCapture = timeCapture;
+		timeCapture = newTimeCapture;
+		if (eNotificationRequired()) {
+			ENotificationImpl notification = new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.CROSSING__TIME_CAPTURE, oldTimeCapture, newTimeCapture);
+			if (msgs == null) msgs = notification; else msgs.add(notification);
+		}
+		return msgs;
 	}
 
 	/**
@@ -232,10 +236,17 @@ public class CrossingImpl extends MinimalEObjectImpl.Container implements Crossi
 	 */
 	@Override
 	public void setTimeCapture(TimeCapture newTimeCapture) {
-		TimeCapture oldTimeCapture = timeCapture;
-		timeCapture = newTimeCapture;
-		if (eNotificationRequired())
-			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.CROSSING__TIME_CAPTURE, oldTimeCapture, timeCapture));
+		if (newTimeCapture != timeCapture) {
+			NotificationChain msgs = null;
+			if (timeCapture != null)
+				msgs = ((InternalEObject)timeCapture).eInverseRemove(this, EOPPOSITE_FEATURE_BASE - TimingDataInterchangePackage.CROSSING__TIME_CAPTURE, null, msgs);
+			if (newTimeCapture != null)
+				msgs = ((InternalEObject)newTimeCapture).eInverseAdd(this, EOPPOSITE_FEATURE_BASE - TimingDataInterchangePackage.CROSSING__TIME_CAPTURE, null, msgs);
+			msgs = basicSetTimeCapture(newTimeCapture, msgs);
+			if (msgs != null) msgs.dispatch();
+		}
+		else if (eNotificationRequired())
+			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.CROSSING__TIME_CAPTURE, newTimeCapture, newTimeCapture));
 	}
 
 	/**
@@ -336,14 +347,28 @@ public class CrossingImpl extends MinimalEObjectImpl.Container implements Crossi
 	 * @generated
 	 */
 	@Override
+	public NotificationChain eInverseRemove(InternalEObject otherEnd, int featureID, NotificationChain msgs) {
+		switch (featureID) {
+			case TimingDataInterchangePackage.CROSSING__IDENTIFICATION:
+				return basicSetIdentification(null, msgs);
+			case TimingDataInterchangePackage.CROSSING__TIME_CAPTURE:
+				return basicSetTimeCapture(null, msgs);
+		}
+		return super.eInverseRemove(otherEnd, featureID, msgs);
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
 	public Object eGet(int featureID, boolean resolve, boolean coreType) {
 		switch (featureID) {
 			case TimingDataInterchangePackage.CROSSING__IDENTIFICATION:
-				if (resolve) return getIdentification();
-				return basicGetIdentification();
+				return getIdentification();
 			case TimingDataInterchangePackage.CROSSING__TIME_CAPTURE:
-				if (resolve) return getTimeCapture();
-				return basicGetTimeCapture();
+				return getTimeCapture();
 			case TimingDataInterchangePackage.CROSSING__CAPTURE_STATUS:
 				return getCaptureStatus();
 			case TimingDataInterchangePackage.CROSSING__PUBLISH_STATUS:

@@ -10,9 +10,8 @@
     editPluginID="com.humanfactor.rw.timing.datainterchange.edit" editorPluginID="com.humanfactor.rw.timing.datainterchange.editor"
     operationReflection="true" importOrganizing="true">
   <foreignModel>timing-data-interchange.ecore</foreignModel>
-  <genPackages prefix="TimingDataInterchange" basePackage="org.rowtown.rms" resource="XMI"
-      disposableProviderFactory="true" contentTypeIdentifier="tdi" fileExtensions="tdi"
-      ecorePackage="timing-data-interchange.ecore#/">
+  <genPackages prefix="TimingDataInterchange" basePackage="org.rowtown.rms" resource="XMI" disposableProviderFactory="true"
+      contentTypeIdentifier="tdi" fileExtensions="tdi" ecorePackage="timing-data-interchange.ecore#/">
     <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//ResultsVersion">
       <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ResultsVersion/primary"/>
       <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//ResultsVersion/firstBackup"/>
@@ -27,6 +26,7 @@
     <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//TimeContent">
       <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//TimeContent/timeOfDay"/>
       <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//TimeContent/splitInterval"/>
+      <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//TimeContent/elapsed"/>
     </genEnums>
     <genEnums typeSafeEnumCompatible="false" ecoreEnum="timing-data-interchange.ecore#//CaptureStatus">
       <genEnumLiterals ecoreEnumLiteral="timing-data-interchange.ecore#//CaptureStatus/expected"/>
@@ -106,6 +106,7 @@
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRegatta/shortName"/>
     </genClasses>
     <genClasses ecoreClass="timing-data-interchange.ecore#//TimingStation">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingStation/id"/>
       <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingStation/crossing"/>
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingStation/name"/>
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingStation/raceCourseId"/>
@@ -116,6 +117,7 @@
       <genFeatures property="None" notify="false" createChild="false" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingStation/timingRegatta"/>
     </genClasses>
     <genClasses ecoreClass="timing-data-interchange.ecore#//TimingRace">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/id"/>
       <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingRace/timingRacingCrew"/>
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/eventId"/>
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRace/stageId"/>
@@ -142,11 +144,11 @@
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRacingCrew/timingStatus"/>
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimingRacingCrew/eligibilityStatus"/>
       <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingRacingCrew/crossing"/>
-      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingRacingCrew/penalty"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//TimingRacingCrew/penalty"/>
     </genClasses>
     <genClasses ecoreClass="timing-data-interchange.ecore#//Crossing">
-      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//Crossing/identification"/>
-      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//Crossing/timeCapture"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//Crossing/identification"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//Crossing/timeCapture"/>
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//Crossing/captureStatus"/>
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//Crossing/publishStatus"/>
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//Crossing/lastModifiedDate"/>
@@ -157,10 +159,10 @@
       <genOperations ecoreOperation="timing-data-interchange.ecore#//CrewIdentifier/resolveRacingCrew"/>
     </genClasses>
     <genClasses ecoreClass="timing-data-interchange.ecore#//RaceCrewIdentifier">
-      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//RaceCrewIdentifier/raceKey"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//RaceCrewIdentifier/raceKey"/>
     </genClasses>
     <genClasses ecoreClass="timing-data-interchange.ecore#//RegattaCrewIdentifier">
-      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//RegattaCrewIdentifier/regattaKey"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//RegattaCrewIdentifier/regattaKey"/>
     </genClasses>
     <genClasses image="false" ecoreClass="timing-data-interchange.ecore#//Observation">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//Observation/created"/>
@@ -171,7 +173,7 @@
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//TimeCapture/timeContent"/>
     </genClasses>
     <genClasses ecoreClass="timing-data-interchange.ecore#//CrewIdentification">
-      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//CrewIdentification/identifier"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference timing-data-interchange.ecore#//CrewIdentification/identifier"/>
     </genClasses>
     <genClasses ecoreClass="timing-data-interchange.ecore#//RegattaKey">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute timing-data-interchange.ecore#//RegattaKey/regattaId"/>

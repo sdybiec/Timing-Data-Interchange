@@ -21,22 +21,22 @@ package org.rowtown.rms.tdi;
  */
 public interface RaceCrewIdentifier extends CrewIdentifier {
 	/**
-	 * Returns the value of the '<em><b>Race Key</b></em>' reference.
+	 * Returns the value of the '<em><b>Race Key</b></em>' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the value of the '<em>Race Key</em>' reference.
+	 * @return the value of the '<em>Race Key</em>' containment reference.
 	 * @see #setRaceKey(TimedRaceKey)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getRaceCrewIdentifier_RaceKey()
-	 * @model
+	 * @model containment="true"
 	 * @generated
 	 */
 	TimedRaceKey getRaceKey();
 
 	/**
-	 * Sets the value of the '{@link org.rowtown.rms.tdi.RaceCrewIdentifier#getRaceKey <em>Race Key</em>}' reference.
+	 * Sets the value of the '{@link org.rowtown.rms.tdi.RaceCrewIdentifier#getRaceKey <em>Race Key</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @param value the new value of the '<em>Race Key</em>' reference.
+	 * @param value the new value of the '<em>Race Key</em>' containment reference.
 	 * @see #getRaceKey()
 	 * @generated
 	 */

@@ -54,7 +54,7 @@ public interface TimingRacingCrew extends EObject {
 	 * @return the value of the '<em>Bow Or Lane Number</em>' attribute.
 	 * @see #setBowOrLaneNumber(int)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingRacingCrew_BowOrLaneNumber()
-	 * @model unique="false" dataType="org.eclipse.emf.ecore.xml.type.Int"
+	 * @model unique="false"
 	 * @generated
 	 */
 	int getBowOrLaneNumber();
@@ -76,7 +76,7 @@ public interface TimingRacingCrew extends EObject {
 	 * @return the value of the '<em>Name</em>' attribute.
 	 * @see #setName(String)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingRacingCrew_Name()
-	 * @model unique="false" dataType="org.eclipse.emf.ecore.xml.type.String"
+	 * @model unique="false"
 	 * @generated
 	 */
 	String getName();
@@ -98,7 +98,7 @@ public interface TimingRacingCrew extends EObject {
 	 * @return the value of the '<em>Status Id</em>' attribute.
 	 * @see #setStatusId(String)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingRacingCrew_StatusId()
-	 * @model unique="false" dataType="org.eclipse.emf.ecore.xml.type.String"
+	 * @model unique="false"
 	 * @generated
 	 */
 	String getStatusId();

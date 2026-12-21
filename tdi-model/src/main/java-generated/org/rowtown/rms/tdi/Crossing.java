@@ -30,44 +30,44 @@ import org.eclipse.emf.ecore.EObject;
  */
 public interface Crossing extends EObject {
 	/**
-	 * Returns the value of the '<em><b>Identification</b></em>' reference.
+	 * Returns the value of the '<em><b>Identification</b></em>' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the value of the '<em>Identification</em>' reference.
+	 * @return the value of the '<em>Identification</em>' containment reference.
 	 * @see #setIdentification(CrewIdentification)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getCrossing_Identification()
-	 * @model
+	 * @model containment="true"
 	 * @generated
 	 */
 	CrewIdentification getIdentification();
 
 	/**
-	 * Sets the value of the '{@link org.rowtown.rms.tdi.Crossing#getIdentification <em>Identification</em>}' reference.
+	 * Sets the value of the '{@link org.rowtown.rms.tdi.Crossing#getIdentification <em>Identification</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @param value the new value of the '<em>Identification</em>' reference.
+	 * @param value the new value of the '<em>Identification</em>' containment reference.
 	 * @see #getIdentification()
 	 * @generated
 	 */
 	void setIdentification(CrewIdentification value);
 
 	/**
-	 * Returns the value of the '<em><b>Time Capture</b></em>' reference.
+	 * Returns the value of the '<em><b>Time Capture</b></em>' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @return the value of the '<em>Time Capture</em>' reference.
+	 * @return the value of the '<em>Time Capture</em>' containment reference.
 	 * @see #setTimeCapture(TimeCapture)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getCrossing_TimeCapture()
-	 * @model
+	 * @model containment="true"
 	 * @generated
 	 */
 	TimeCapture getTimeCapture();
 
 	/**
-	 * Sets the value of the '{@link org.rowtown.rms.tdi.Crossing#getTimeCapture <em>Time Capture</em>}' reference.
+	 * Sets the value of the '{@link org.rowtown.rms.tdi.Crossing#getTimeCapture <em>Time Capture</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @param value the new value of the '<em>Time Capture</em>' reference.
+	 * @param value the new value of the '<em>Time Capture</em>' containment reference.
 	 * @see #getTimeCapture()
 	 * @generated
 	 */

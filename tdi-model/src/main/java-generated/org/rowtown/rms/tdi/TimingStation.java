@@ -15,6 +15,7 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
+ *   <li>{@link org.rowtown.rms.tdi.TimingStation#getId <em>Id</em>}</li>
  *   <li>{@link org.rowtown.rms.tdi.TimingStation#getCrossing <em>Crossing</em>}</li>
  *   <li>{@link org.rowtown.rms.tdi.TimingStation#getName <em>Name</em>}</li>
  *   <li>{@link org.rowtown.rms.tdi.TimingStation#getRaceCourseId <em>Race Course Id</em>}</li>
@@ -30,6 +31,28 @@ import org.eclipse.emf.ecore.EObject;
  * @generated
  */
 public interface TimingStation extends EObject {
+	/**
+	 * Returns the value of the '<em><b>Id</b></em>' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the value of the '<em>Id</em>' attribute.
+	 * @see #setId(String)
+	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingStation_Id()
+	 * @model
+	 * @generated
+	 */
+	String getId();
+
+	/**
+	 * Sets the value of the '{@link org.rowtown.rms.tdi.TimingStation#getId <em>Id</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @param value the new value of the '<em>Id</em>' attribute.
+	 * @see #getId()
+	 * @generated
+	 */
+	void setId(String value);
+
 	/**
 	 * Returns the value of the '<em><b>Crossing</b></em>' containment reference list.
 	 * The list contents are of type {@link org.rowtown.rms.tdi.Crossing}.

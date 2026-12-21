@@ -34,6 +34,7 @@ import org.rowtown.rms.tdi.TimingStation;
  * The following features are implemented:
  * </p>
  * <ul>
+ *   <li>{@link org.rowtown.rms.tdi.impl.TimingStationImpl#getId <em>Id</em>}</li>
  *   <li>{@link org.rowtown.rms.tdi.impl.TimingStationImpl#getCrossing <em>Crossing</em>}</li>
  *   <li>{@link org.rowtown.rms.tdi.impl.TimingStationImpl#getName <em>Name</em>}</li>
  *   <li>{@link org.rowtown.rms.tdi.impl.TimingStationImpl#getRaceCourseId <em>Race Course Id</em>}</li>
@@ -47,6 +48,26 @@ import org.rowtown.rms.tdi.TimingStation;
  * @generated
  */
 public class TimingStationImpl extends MinimalEObjectImpl.Container implements TimingStation {
+	/**
+	 * The default value of the '{@link #getId() <em>Id</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #getId()
+	 * @generated
+	 * @ordered
+	 */
+	protected static final String ID_EDEFAULT = null;
+
+	/**
+	 * The cached value of the '{@link #getId() <em>Id</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #getId()
+	 * @generated
+	 * @ordered
+	 */
+	protected String id = ID_EDEFAULT;
+
 	/**
 	 * The cached value of the '{@link #getCrossing() <em>Crossing</em>}' containment reference list.
 	 * <!-- begin-user-doc -->
@@ -194,6 +215,29 @@ public class TimingStationImpl extends MinimalEObjectImpl.Container implements T
 	@Override
 	protected EClass eStaticClass() {
 		return TimingDataInterchangePackage.Literals.TIMING_STATION;
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public String getId() {
+		return id;
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public void setId(String newId) {
+		String oldId = id;
+		id = newId;
+		if (eNotificationRequired())
+			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.TIMING_STATION__ID, oldId, id));
 	}
 
 	/**
@@ -444,6 +488,8 @@ public class TimingStationImpl extends MinimalEObjectImpl.Container implements T
 	@Override
 	public Object eGet(int featureID, boolean resolve, boolean coreType) {
 		switch (featureID) {
+			case TimingDataInterchangePackage.TIMING_STATION__ID:
+				return getId();
 			case TimingDataInterchangePackage.TIMING_STATION__CROSSING:
 				return getCrossing();
 			case TimingDataInterchangePackage.TIMING_STATION__NAME:
@@ -473,6 +519,9 @@ public class TimingStationImpl extends MinimalEObjectImpl.Container implements T
 	@Override
 	public void eSet(int featureID, Object newValue) {
 		switch (featureID) {
+			case TimingDataInterchangePackage.TIMING_STATION__ID:
+				setId((String)newValue);
+				return;
 			case TimingDataInterchangePackage.TIMING_STATION__CROSSING:
 				getCrossing().clear();
 				getCrossing().addAll((Collection<? extends Crossing>)newValue);
@@ -510,6 +559,9 @@ public class TimingStationImpl extends MinimalEObjectImpl.Container implements T
 	@Override
 	public void eUnset(int featureID) {
 		switch (featureID) {
+			case TimingDataInterchangePackage.TIMING_STATION__ID:
+				setId(ID_EDEFAULT);
+				return;
 			case TimingDataInterchangePackage.TIMING_STATION__CROSSING:
 				getCrossing().clear();
 				return;
@@ -546,6 +598,8 @@ public class TimingStationImpl extends MinimalEObjectImpl.Container implements T
 	@Override
 	public boolean eIsSet(int featureID) {
 		switch (featureID) {
+			case TimingDataInterchangePackage.TIMING_STATION__ID:
+				return ID_EDEFAULT == null ? id != null : !ID_EDEFAULT.equals(id);
 			case TimingDataInterchangePackage.TIMING_STATION__CROSSING:
 				return crossing != null && !crossing.isEmpty();
 			case TimingDataInterchangePackage.TIMING_STATION__NAME:
@@ -576,7 +630,9 @@ public class TimingStationImpl extends MinimalEObjectImpl.Container implements T
 		if (eIsProxy()) return super.toString();
 
 		StringBuilder result = new StringBuilder(super.toString());
-		result.append(" (name: ");
+		result.append(" (id: ");
+		result.append(id);
+		result.append(", name: ");
 		result.append(name);
 		result.append(", raceCourseId: ");
 		result.append(raceCourseId);

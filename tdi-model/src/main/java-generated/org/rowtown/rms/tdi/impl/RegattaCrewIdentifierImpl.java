@@ -3,6 +3,7 @@
 package org.rowtown.rms.tdi.impl;
 
 import org.eclipse.emf.common.notify.Notification;
+import org.eclipse.emf.common.notify.NotificationChain;
 
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.InternalEObject;
@@ -28,7 +29,7 @@ import org.rowtown.rms.tdi.TimingDataInterchangePackage;
  */
 public class RegattaCrewIdentifierImpl extends CrewIdentifierImpl implements RegattaCrewIdentifier {
 	/**
-	 * The cached value of the '{@link #getRegattaKey() <em>Regatta Key</em>}' reference.
+	 * The cached value of the '{@link #getRegattaKey() <em>Regatta Key</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @see #getRegattaKey()
@@ -63,14 +64,6 @@ public class RegattaCrewIdentifierImpl extends CrewIdentifierImpl implements Reg
 	 */
 	@Override
 	public RegattaKey getRegattaKey() {
-		if (regattaKey != null && regattaKey.eIsProxy()) {
-			InternalEObject oldRegattaKey = (InternalEObject)regattaKey;
-			regattaKey = (RegattaKey)eResolveProxy(oldRegattaKey);
-			if (regattaKey != oldRegattaKey) {
-				if (eNotificationRequired())
-					eNotify(new ENotificationImpl(this, Notification.RESOLVE, TimingDataInterchangePackage.REGATTA_CREW_IDENTIFIER__REGATTA_KEY, oldRegattaKey, regattaKey));
-			}
-		}
 		return regattaKey;
 	}
 
@@ -79,8 +72,14 @@ public class RegattaCrewIdentifierImpl extends CrewIdentifierImpl implements Reg
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public RegattaKey basicGetRegattaKey() {
-		return regattaKey;
+	public NotificationChain basicSetRegattaKey(RegattaKey newRegattaKey, NotificationChain msgs) {
+		RegattaKey oldRegattaKey = regattaKey;
+		regattaKey = newRegattaKey;
+		if (eNotificationRequired()) {
+			ENotificationImpl notification = new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.REGATTA_CREW_IDENTIFIER__REGATTA_KEY, oldRegattaKey, newRegattaKey);
+			if (msgs == null) msgs = notification; else msgs.add(notification);
+		}
+		return msgs;
 	}
 
 	/**
@@ -90,10 +89,31 @@ public class RegattaCrewIdentifierImpl extends CrewIdentifierImpl implements Reg
 	 */
 	@Override
 	public void setRegattaKey(RegattaKey newRegattaKey) {
-		RegattaKey oldRegattaKey = regattaKey;
-		regattaKey = newRegattaKey;
-		if (eNotificationRequired())
-			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.REGATTA_CREW_IDENTIFIER__REGATTA_KEY, oldRegattaKey, regattaKey));
+		if (newRegattaKey != regattaKey) {
+			NotificationChain msgs = null;
+			if (regattaKey != null)
+				msgs = ((InternalEObject)regattaKey).eInverseRemove(this, EOPPOSITE_FEATURE_BASE - TimingDataInterchangePackage.REGATTA_CREW_IDENTIFIER__REGATTA_KEY, null, msgs);
+			if (newRegattaKey != null)
+				msgs = ((InternalEObject)newRegattaKey).eInverseAdd(this, EOPPOSITE_FEATURE_BASE - TimingDataInterchangePackage.REGATTA_CREW_IDENTIFIER__REGATTA_KEY, null, msgs);
+			msgs = basicSetRegattaKey(newRegattaKey, msgs);
+			if (msgs != null) msgs.dispatch();
+		}
+		else if (eNotificationRequired())
+			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.REGATTA_CREW_IDENTIFIER__REGATTA_KEY, newRegattaKey, newRegattaKey));
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public NotificationChain eInverseRemove(InternalEObject otherEnd, int featureID, NotificationChain msgs) {
+		switch (featureID) {
+			case TimingDataInterchangePackage.REGATTA_CREW_IDENTIFIER__REGATTA_KEY:
+				return basicSetRegattaKey(null, msgs);
+		}
+		return super.eInverseRemove(otherEnd, featureID, msgs);
 	}
 
 	/**
@@ -105,8 +125,7 @@ public class RegattaCrewIdentifierImpl extends CrewIdentifierImpl implements Reg
 	public Object eGet(int featureID, boolean resolve, boolean coreType) {
 		switch (featureID) {
 			case TimingDataInterchangePackage.REGATTA_CREW_IDENTIFIER__REGATTA_KEY:
-				if (resolve) return getRegattaKey();
-				return basicGetRegattaKey();
+				return getRegattaKey();
 		}
 		return super.eGet(featureID, resolve, coreType);
 	}

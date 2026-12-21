@@ -100,9 +100,26 @@ public abstract class CrewIdentifierImpl extends MinimalEObjectImpl.Container im
 	 */
 	@Override
 	public TimingRacingCrew resolveRacingCrew() {
-		// TODO: implement this method
-		// Ensure that you remove @generated or mark it @generated NOT
-		throw new UnsupportedOperationException();
+		if (!(this instanceof org.rowtown.rms.tdi.RaceCrewIdentifier identifier) || identifier.getRaceKey() == null) {
+		 return null;
+		}
+		org.rowtown.rms.tdi.TimedRaceKey key = identifier.getRaceKey();
+		for (org.eclipse.emf.ecore.EObject root = this; root != null; root = root.eContainer()) {
+		 if (root instanceof org.rowtown.rms.tdi.TimingRegatta regatta) {
+		  for (org.rowtown.rms.tdi.TimingRace race : regatta.getTimingRace()) {
+		   if (java.util.Objects.equals(race.getEventId(), key.getEventId())
+		     && java.util.Objects.equals(race.getStageId(), key.getStageId())
+		     && java.util.Objects.equals(race.getRaceId(), key.getRaceId())) {
+		    for (org.rowtown.rms.tdi.TimingRacingCrew crew : race.getTimingRacingCrew()) {
+		     if (crew.getBowOrLaneNumber() == getId()) {
+		      return crew;
+		     }
+		    }
+		   }
+		  }
+		 }
+		}
+		return null;
 	}
 
 	/**

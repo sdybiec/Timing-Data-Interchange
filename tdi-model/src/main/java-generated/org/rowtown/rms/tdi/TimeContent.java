@@ -36,7 +36,17 @@ public enum TimeContent implements Enumerator {
 	 * @generated
 	 * @ordered
 	 */
-	SPLIT_INTERVAL(1, "splitInterval", "splitInterval");
+	SPLIT_INTERVAL(1, "splitInterval", "splitInterval"),
+
+	/**
+	 * The '<em><b>Elapsed</b></em>' literal object.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #ELAPSED_VALUE
+	 * @generated
+	 * @ordered
+	 */
+	ELAPSED(2, "elapsed", "elapsed");
 
 	/**
 	 * The '<em><b>Time Of Day</b></em>' literal value.
@@ -61,6 +71,17 @@ public enum TimeContent implements Enumerator {
 	public static final int SPLIT_INTERVAL_VALUE = 1;
 
 	/**
+	 * The '<em><b>Elapsed</b></em>' literal value.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #ELAPSED
+	 * @model name="elapsed"
+	 * @generated
+	 * @ordered
+	 */
+	public static final int ELAPSED_VALUE = 2;
+
+	/**
 	 * An array of all the '<em><b>Time Content</b></em>' enumerators.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -70,6 +91,7 @@ public enum TimeContent implements Enumerator {
 		new TimeContent[] {
 			TIME_OF_DAY,
 			SPLIT_INTERVAL,
+			ELAPSED,
 		};
 
 	/**
@@ -128,6 +150,7 @@ public enum TimeContent implements Enumerator {
 		switch (value) {
 			case TIME_OF_DAY_VALUE: return TIME_OF_DAY;
 			case SPLIT_INTERVAL_VALUE: return SPLIT_INTERVAL;
+			case ELAPSED_VALUE: return ELAPSED;
 		}
 		return null;
 	}

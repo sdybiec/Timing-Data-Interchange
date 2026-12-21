@@ -596,8 +596,26 @@ public class TimingDataInterchangeFactoryImpl extends EFactoryImpl implements Ti
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
+	public LocalDate createLocalDate(final String it) {
+		return it == null || it.isEmpty() ? null : java.time.LocalDate.parse(it);
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
 	public LocalDate createLocalDateFromString(EDataType eDataType, String initialValue) {
-		return (LocalDate)super.createFromString(eDataType, initialValue);
+		return createLocalDate(initialValue);
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	public String convertLocalDate(final LocalDate it) {
+		return it == null ? null : it.toString();
 	}
 
 	/**
@@ -606,7 +624,16 @@ public class TimingDataInterchangeFactoryImpl extends EFactoryImpl implements Ti
 	 * @generated
 	 */
 	public String convertLocalDateToString(EDataType eDataType, Object instanceValue) {
-		return super.convertToString(eDataType, instanceValue);
+		return convertLocalDate((LocalDate)instanceValue);
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	public LocalTime createLocalTime(final String it) {
+		return it == null || it.isEmpty() ? null : java.time.LocalTime.parse(it);
 	}
 
 	/**
@@ -615,7 +642,16 @@ public class TimingDataInterchangeFactoryImpl extends EFactoryImpl implements Ti
 	 * @generated
 	 */
 	public LocalTime createLocalTimeFromString(EDataType eDataType, String initialValue) {
-		return (LocalTime)super.createFromString(eDataType, initialValue);
+		return createLocalTime(initialValue);
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	public String convertLocalTime(final LocalTime it) {
+		return it == null ? null : it.toString();
 	}
 
 	/**
@@ -624,7 +660,7 @@ public class TimingDataInterchangeFactoryImpl extends EFactoryImpl implements Ti
 	 * @generated
 	 */
 	public String convertLocalTimeToString(EDataType eDataType, Object instanceValue) {
-		return super.convertToString(eDataType, instanceValue);
+		return convertLocalTime((LocalTime)instanceValue);
 	}
 
 	/**

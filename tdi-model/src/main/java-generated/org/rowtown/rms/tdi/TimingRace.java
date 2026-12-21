@@ -18,6 +18,7 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
+ *   <li>{@link org.rowtown.rms.tdi.TimingRace#getId <em>Id</em>}</li>
  *   <li>{@link org.rowtown.rms.tdi.TimingRace#getTimingRacingCrew <em>Timing Racing Crew</em>}</li>
  *   <li>{@link org.rowtown.rms.tdi.TimingRace#getEventId <em>Event Id</em>}</li>
  *   <li>{@link org.rowtown.rms.tdi.TimingRace#getStageId <em>Stage Id</em>}</li>
@@ -40,6 +41,28 @@ import org.eclipse.emf.ecore.EObject;
  */
 public interface TimingRace extends EObject {
 	/**
+	 * Returns the value of the '<em><b>Id</b></em>' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the value of the '<em>Id</em>' attribute.
+	 * @see #setId(String)
+	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingRace_Id()
+	 * @model
+	 * @generated
+	 */
+	String getId();
+
+	/**
+	 * Sets the value of the '{@link org.rowtown.rms.tdi.TimingRace#getId <em>Id</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @param value the new value of the '<em>Id</em>' attribute.
+	 * @see #getId()
+	 * @generated
+	 */
+	void setId(String value);
+
+	/**
 	 * Returns the value of the '<em><b>Timing Racing Crew</b></em>' containment reference list.
 	 * The list contents are of type {@link org.rowtown.rms.tdi.TimingRacingCrew}.
 	 * It is bidirectional and its opposite is '{@link org.rowtown.rms.tdi.TimingRacingCrew#getTimingRace <em>Timing Race</em>}'.
@@ -60,7 +83,7 @@ public interface TimingRace extends EObject {
 	 * @return the value of the '<em>Event Id</em>' attribute.
 	 * @see #setEventId(String)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingRace_EventId()
-	 * @model unique="false" dataType="org.eclipse.emf.ecore.xml.type.String"
+	 * @model unique="false"
 	 * @generated
 	 */
 	String getEventId();
@@ -82,7 +105,7 @@ public interface TimingRace extends EObject {
 	 * @return the value of the '<em>Stage Id</em>' attribute.
 	 * @see #setStageId(String)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingRace_StageId()
-	 * @model unique="false" dataType="org.eclipse.emf.ecore.xml.type.String"
+	 * @model unique="false"
 	 * @generated
 	 */
 	String getStageId();
@@ -104,7 +127,7 @@ public interface TimingRace extends EObject {
 	 * @return the value of the '<em>Race Id</em>' attribute.
 	 * @see #setRaceId(String)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingRace_RaceId()
-	 * @model unique="false" dataType="org.eclipse.emf.ecore.xml.type.String"
+	 * @model unique="false"
 	 * @generated
 	 */
 	String getRaceId();
@@ -126,7 +149,7 @@ public interface TimingRace extends EObject {
 	 * @return the value of the '<em>Name</em>' attribute.
 	 * @see #setName(String)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingRace_Name()
-	 * @model unique="false" dataType="org.eclipse.emf.ecore.xml.type.String"
+	 * @model unique="false"
 	 * @generated
 	 */
 	String getName();
@@ -194,7 +217,7 @@ public interface TimingRace extends EObject {
 	 * @see #unsetWinningTime()
 	 * @see #setWinningTime(long)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingRace_WinningTime()
-	 * @model unique="false" unsettable="true" dataType="org.eclipse.emf.ecore.xml.type.Long"
+	 * @model unique="false" unsettable="true"
 	 * @generated
 	 */
 	long getWinningTime();

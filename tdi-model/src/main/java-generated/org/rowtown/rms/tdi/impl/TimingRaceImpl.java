@@ -38,6 +38,7 @@ import org.rowtown.rms.tdi.TimingRegatta;
  * The following features are implemented:
  * </p>
  * <ul>
+ *   <li>{@link org.rowtown.rms.tdi.impl.TimingRaceImpl#getId <em>Id</em>}</li>
  *   <li>{@link org.rowtown.rms.tdi.impl.TimingRaceImpl#getTimingRacingCrew <em>Timing Racing Crew</em>}</li>
  *   <li>{@link org.rowtown.rms.tdi.impl.TimingRaceImpl#getEventId <em>Event Id</em>}</li>
  *   <li>{@link org.rowtown.rms.tdi.impl.TimingRaceImpl#getStageId <em>Stage Id</em>}</li>
@@ -57,6 +58,26 @@ import org.rowtown.rms.tdi.TimingRegatta;
  * @generated
  */
 public class TimingRaceImpl extends MinimalEObjectImpl.Container implements TimingRace {
+	/**
+	 * The default value of the '{@link #getId() <em>Id</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #getId()
+	 * @generated
+	 * @ordered
+	 */
+	protected static final String ID_EDEFAULT = null;
+
+	/**
+	 * The cached value of the '{@link #getId() <em>Id</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #getId()
+	 * @generated
+	 * @ordered
+	 */
+	protected String id = ID_EDEFAULT;
+
 	/**
 	 * The cached value of the '{@link #getTimingRacingCrew() <em>Timing Racing Crew</em>}' containment reference list.
 	 * <!-- begin-user-doc -->
@@ -333,6 +354,29 @@ public class TimingRaceImpl extends MinimalEObjectImpl.Container implements Timi
 	@Override
 	protected EClass eStaticClass() {
 		return TimingDataInterchangePackage.Literals.TIMING_RACE;
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public String getId() {
+		return id;
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public void setId(String newId) {
+		String oldId = id;
+		id = newId;
+		if (eNotificationRequired())
+			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.TIMING_RACE__ID, oldId, id));
 	}
 
 	/**
@@ -751,6 +795,8 @@ public class TimingRaceImpl extends MinimalEObjectImpl.Container implements Timi
 	@Override
 	public Object eGet(int featureID, boolean resolve, boolean coreType) {
 		switch (featureID) {
+			case TimingDataInterchangePackage.TIMING_RACE__ID:
+				return getId();
 			case TimingDataInterchangePackage.TIMING_RACE__TIMING_RACING_CREW:
 				return getTimingRacingCrew();
 			case TimingDataInterchangePackage.TIMING_RACE__EVENT_ID:
@@ -792,6 +838,9 @@ public class TimingRaceImpl extends MinimalEObjectImpl.Container implements Timi
 	@Override
 	public void eSet(int featureID, Object newValue) {
 		switch (featureID) {
+			case TimingDataInterchangePackage.TIMING_RACE__ID:
+				setId((String)newValue);
+				return;
 			case TimingDataInterchangePackage.TIMING_RACE__TIMING_RACING_CREW:
 				getTimingRacingCrew().clear();
 				getTimingRacingCrew().addAll((Collection<? extends TimingRacingCrew>)newValue);
@@ -847,6 +896,9 @@ public class TimingRaceImpl extends MinimalEObjectImpl.Container implements Timi
 	@Override
 	public void eUnset(int featureID) {
 		switch (featureID) {
+			case TimingDataInterchangePackage.TIMING_RACE__ID:
+				setId(ID_EDEFAULT);
+				return;
 			case TimingDataInterchangePackage.TIMING_RACE__TIMING_RACING_CREW:
 				getTimingRacingCrew().clear();
 				return;
@@ -901,6 +953,8 @@ public class TimingRaceImpl extends MinimalEObjectImpl.Container implements Timi
 	@Override
 	public boolean eIsSet(int featureID) {
 		switch (featureID) {
+			case TimingDataInterchangePackage.TIMING_RACE__ID:
+				return ID_EDEFAULT == null ? id != null : !ID_EDEFAULT.equals(id);
 			case TimingDataInterchangePackage.TIMING_RACE__TIMING_RACING_CREW:
 				return timingRacingCrew != null && !timingRacingCrew.isEmpty();
 			case TimingDataInterchangePackage.TIMING_RACE__EVENT_ID:
@@ -943,7 +997,9 @@ public class TimingRaceImpl extends MinimalEObjectImpl.Container implements Timi
 		if (eIsProxy()) return super.toString();
 
 		StringBuilder result = new StringBuilder(super.toString());
-		result.append(" (eventId: ");
+		result.append(" (id: ");
+		result.append(id);
+		result.append(", eventId: ");
 		result.append(eventId);
 		result.append(", stageId: ");
 		result.append(stageId);
