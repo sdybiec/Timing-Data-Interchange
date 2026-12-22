@@ -264,9 +264,11 @@ public interface TimingRace extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Timing Method</em>' attribute.
 	 * @see org.rowtown.rms.tdi.TimingMethod
+	 * @see #isSetTimingMethod()
+	 * @see #unsetTimingMethod()
 	 * @see #setTimingMethod(TimingMethod)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingRace_TimingMethod()
-	 * @model
+	 * @model unsettable="true" required="true"
 	 * @generated
 	 */
 	TimingMethod getTimingMethod();
@@ -277,10 +279,35 @@ public interface TimingRace extends EObject {
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Timing Method</em>' attribute.
 	 * @see org.rowtown.rms.tdi.TimingMethod
+	 * @see #isSetTimingMethod()
+	 * @see #unsetTimingMethod()
 	 * @see #getTimingMethod()
 	 * @generated
 	 */
 	void setTimingMethod(TimingMethod value);
+
+	/**
+	 * Unsets the value of the '{@link org.rowtown.rms.tdi.TimingRace#getTimingMethod <em>Timing Method</em>}' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see #isSetTimingMethod()
+	 * @see #getTimingMethod()
+	 * @see #setTimingMethod(TimingMethod)
+	 * @generated
+	 */
+	void unsetTimingMethod();
+
+	/**
+	 * Returns whether the value of the '{@link org.rowtown.rms.tdi.TimingRace#getTimingMethod <em>Timing Method</em>}' attribute is set.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return whether the value of the '<em>Timing Method</em>' attribute is set.
+	 * @see #unsetTimingMethod()
+	 * @see #getTimingMethod()
+	 * @see #setTimingMethod(TimingMethod)
+	 * @generated
+	 */
+	boolean isSetTimingMethod();
 
 	/**
 	 * Returns the value of the '<em><b>Status</b></em>' attribute.

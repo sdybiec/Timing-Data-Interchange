@@ -75,6 +75,7 @@ public interface Crossing extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Capture Status</b></em>' attribute.
+	 * The default value is <code>"expected"</code>.
 	 * The literals are from the enumeration {@link org.rowtown.rms.tdi.CaptureStatus}.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -82,7 +83,7 @@ public interface Crossing extends EObject {
 	 * @see org.rowtown.rms.tdi.CaptureStatus
 	 * @see #setCaptureStatus(CaptureStatus)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getCrossing_CaptureStatus()
-	 * @model
+	 * @model default="expected"
 	 * @generated
 	 */
 	CaptureStatus getCaptureStatus();
@@ -100,6 +101,7 @@ public interface Crossing extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Publish Status</b></em>' attribute.
+	 * The default value is <code>"unpublished"</code>.
 	 * The literals are from the enumeration {@link org.rowtown.rms.tdi.PublishStatus}.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -107,7 +109,7 @@ public interface Crossing extends EObject {
 	 * @see org.rowtown.rms.tdi.PublishStatus
 	 * @see #setPublishStatus(PublishStatus)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getCrossing_PublishStatus()
-	 * @model
+	 * @model default="unpublished"
 	 * @generated
 	 */
 	PublishStatus getPublishStatus();

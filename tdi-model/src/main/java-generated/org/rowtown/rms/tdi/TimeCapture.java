@@ -23,12 +23,13 @@ package org.rowtown.rms.tdi;
 public interface TimeCapture extends Observation {
 	/**
 	 * Returns the value of the '<em><b>Time</b></em>' attribute.
+	 * The default value is <code>"0"</code>.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Time</em>' attribute.
 	 * @see #setTime(long)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimeCapture_Time()
-	 * @model
+	 * @model default="0"
 	 * @generated
 	 */
 	long getTime();
@@ -45,6 +46,7 @@ public interface TimeCapture extends Observation {
 
 	/**
 	 * Returns the value of the '<em><b>Time Content</b></em>' attribute.
+	 * The default value is <code>"timeOfDay"</code>.
 	 * The literals are from the enumeration {@link org.rowtown.rms.tdi.TimeContent}.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -52,7 +54,7 @@ public interface TimeCapture extends Observation {
 	 * @see org.rowtown.rms.tdi.TimeContent
 	 * @see #setTimeContent(TimeContent)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimeCapture_TimeContent()
-	 * @model
+	 * @model default="timeOfDay"
 	 * @generated
 	 */
 	TimeContent getTimeContent();

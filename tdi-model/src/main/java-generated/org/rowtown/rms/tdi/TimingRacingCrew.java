@@ -208,6 +208,7 @@ public interface TimingRacingCrew extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Eligibility Status</b></em>' attribute.
+	 * The default value is <code>"eligible"</code>.
 	 * The literals are from the enumeration {@link org.rowtown.rms.tdi.EligibilityStatus}.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -215,7 +216,7 @@ public interface TimingRacingCrew extends EObject {
 	 * @see org.rowtown.rms.tdi.EligibilityStatus
 	 * @see #setEligibilityStatus(EligibilityStatus)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingRacingCrew_EligibilityStatus()
-	 * @model
+	 * @model default="eligible"
 	 * @generated
 	 */
 	EligibilityStatus getEligibilityStatus();

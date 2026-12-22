@@ -1702,9 +1702,9 @@ public class TimingDataInterchangePackageImpl extends EPackageImpl implements Ti
 		initEAttribute(getTimingStation_Name(), ecorePackage.getEString(), "name", null, 0, 1, TimingStation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getTimingStation_RaceCourseId(), ecorePackage.getEString(), "raceCourseId", null, 0, 1, TimingStation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getTimingStation_MilestoneId(), ecorePackage.getEString(), "milestoneId", null, 0, 1, TimingStation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, !IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getTimingStation_VersionId(), this.getResultsVersion(), "versionId", null, 0, 1, TimingStation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getTimingStation_Position(), this.getMilestonePosition(), "position", null, 1, 1, TimingStation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getTimingStation_ProgressDistance(), ecorePackage.getEDouble(), "progressDistance", null, 1, 1, TimingStation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getTimingStation_VersionId(), this.getResultsVersion(), "versionId", "Primary", 0, 1, TimingStation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getTimingStation_Position(), this.getMilestonePosition(), "position", "start", 1, 1, TimingStation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getTimingStation_ProgressDistance(), ecorePackage.getEDouble(), "progressDistance", "0.0", 1, 1, TimingStation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEReference(getTimingStation_TimingRegatta(), this.getTimingRegatta(), this.getTimingRegatta_TimingStation(), "timingRegatta", null, 0, 1, TimingStation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		initEClass(timingRaceEClass, TimingRace.class, "TimingRace", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
@@ -1718,7 +1718,7 @@ public class TimingDataInterchangePackageImpl extends EPackageImpl implements Ti
 		initEAttribute(getTimingRace_RaceNumber(), ecorePackage.getEString(), "raceNumber", null, 0, 1, TimingRace.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getTimingRace_ProgressionRule(), ecorePackage.getEString(), "progressionRule", null, 0, 1, TimingRace.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getTimingRace_WinningTime(), ecorePackage.getELong(), "winningTime", null, 0, 1, TimingRace.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_UNSETTABLE, !IS_ID, !IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getTimingRace_TimingMethod(), this.getTimingMethod(), "timingMethod", null, 0, 1, TimingRace.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getTimingRace_TimingMethod(), this.getTimingMethod(), "timingMethod", null, 1, 1, TimingRace.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getTimingRace_Status(), this.getRaceStatus(), "status", null, 0, 1, TimingRace.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getTimingRace_ShellType(), this.getShellType(), "shellType", null, 0, 1, TimingRace.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getTimingRace_ScheduledDate(), this.getLocalDate(), "scheduledDate", null, 0, 1, TimingRace.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
@@ -1734,20 +1734,20 @@ public class TimingDataInterchangePackageImpl extends EPackageImpl implements Ti
 		initEReference(getTimingRacingCrew_TimingRace(), this.getTimingRace(), this.getTimingRace_TimingRacingCrew(), "timingRace", null, 0, 1, TimingRacingCrew.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getTimingRacingCrew_Comments(), ecorePackage.getEString(), "comments", null, 0, 1, TimingRacingCrew.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getTimingRacingCrew_TimingStatus(), this.getTimingStatus(), "timingStatus", null, 0, 1, TimingRacingCrew.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getTimingRacingCrew_EligibilityStatus(), this.getEligibilityStatus(), "eligibilityStatus", null, 0, 1, TimingRacingCrew.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getTimingRacingCrew_EligibilityStatus(), this.getEligibilityStatus(), "eligibilityStatus", "eligible", 0, 1, TimingRacingCrew.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEReference(getTimingRacingCrew_Crossing(), this.getCrossing(), null, "crossing", null, 0, 1, TimingRacingCrew.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEReference(getTimingRacingCrew_Penalty(), this.getPenaltyAssessment(), null, "penalty", null, 0, 1, TimingRacingCrew.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		initEClass(crossingEClass, Crossing.class, "Crossing", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
 		initEReference(getCrossing_Identification(), this.getCrewIdentification(), null, "identification", null, 0, 1, Crossing.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEReference(getCrossing_TimeCapture(), this.getTimeCapture(), null, "timeCapture", null, 0, 1, Crossing.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getCrossing_CaptureStatus(), this.getCaptureStatus(), "captureStatus", null, 0, 1, Crossing.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getCrossing_PublishStatus(), this.getPublishStatus(), "publishStatus", null, 0, 1, Crossing.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getCrossing_CaptureStatus(), this.getCaptureStatus(), "captureStatus", "expected", 0, 1, Crossing.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getCrossing_PublishStatus(), this.getPublishStatus(), "publishStatus", "unpublished", 0, 1, Crossing.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getCrossing_LastModifiedDate(), this.getLocalDate(), "lastModifiedDate", null, 0, 1, Crossing.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, !IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getCrossing_LastModifiedTime(), this.getLocalTime(), "lastModifiedTime", null, 0, 1, Crossing.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		initEClass(crewIdentifierEClass, CrewIdentifier.class, "CrewIdentifier", IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
-		initEAttribute(getCrewIdentifier_Id(), ecorePackage.getEInt(), "id", null, 0, 1, CrewIdentifier.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getCrewIdentifier_Id(), ecorePackage.getEInt(), "id", "0", 0, 1, CrewIdentifier.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		initEOperation(getCrewIdentifier__ResolveRacingCrew(), this.getTimingRacingCrew(), "resolveRacingCrew", 0, 1, IS_UNIQUE, IS_ORDERED);
 
@@ -1762,8 +1762,8 @@ public class TimingDataInterchangePackageImpl extends EPackageImpl implements Ti
 		initEAttribute(getObservation_Comment(), ecorePackage.getEString(), "comment", null, 0, 1, Observation.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		initEClass(timeCaptureEClass, TimeCapture.class, "TimeCapture", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
-		initEAttribute(getTimeCapture_Time(), ecorePackage.getELong(), "time", null, 0, 1, TimeCapture.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getTimeCapture_TimeContent(), this.getTimeContent(), "timeContent", null, 0, 1, TimeCapture.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getTimeCapture_Time(), ecorePackage.getELong(), "time", "0", 0, 1, TimeCapture.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getTimeCapture_TimeContent(), this.getTimeContent(), "timeContent", "timeOfDay", 0, 1, TimeCapture.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		initEClass(crewIdentificationEClass, CrewIdentification.class, "CrewIdentification", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
 		initEReference(getCrewIdentification_Identifier(), this.getCrewIdentifier(), null, "identifier", null, 0, 1, CrewIdentification.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
@@ -1787,7 +1787,7 @@ public class TimingDataInterchangePackageImpl extends EPackageImpl implements Ti
 		initEAttribute(getTimingMilestoneKey_MilestoneId(), ecorePackage.getEString(), "milestoneId", null, 0, 1, TimingMilestoneKey.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		initEClass(timingStationKeyEClass, TimingStationKey.class, "TimingStationKey", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
-		initEAttribute(getTimingStationKey_VersionId(), this.getResultsVersion(), "versionId", null, 0, 1, TimingStationKey.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getTimingStationKey_VersionId(), this.getResultsVersion(), "versionId", "Primary", 0, 1, TimingStationKey.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		initEClass(timedRaceKeyEClass, TimedRaceKey.class, "TimedRaceKey", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
 		initEAttribute(getTimedRaceKey_EventId(), ecorePackage.getEString(), "eventId", null, 0, 1, TimedRaceKey.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
@@ -1795,7 +1795,7 @@ public class TimingDataInterchangePackageImpl extends EPackageImpl implements Ti
 		initEAttribute(getTimedRaceKey_RaceId(), ecorePackage.getEString(), "raceId", null, 0, 1, TimedRaceKey.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		initEClass(timedRacingCrewKeyEClass, TimedRacingCrewKey.class, "TimedRacingCrewKey", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
-		initEAttribute(getTimedRacingCrewKey_LaneOrBowNumber(), ecorePackage.getEInt(), "laneOrBowNumber", null, 0, 1, TimedRacingCrewKey.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getTimedRacingCrewKey_LaneOrBowNumber(), ecorePackage.getEInt(), "laneOrBowNumber", "0", 0, 1, TimedRacingCrewKey.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		initEClass(resultsExceptionEClass, ResultsException.class, "ResultsException", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
 		initEAttribute(getResultsException_Message(), ecorePackage.getEString(), "message", null, 0, 1, ResultsException.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, !IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
@@ -1807,7 +1807,7 @@ public class TimingDataInterchangePackageImpl extends EPackageImpl implements Ti
 		initEAttribute(getPenaltyAssessment_Name(), ecorePackage.getEString(), "name", null, 0, 1, PenaltyAssessment.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getPenaltyAssessment_Code(), ecorePackage.getEString(), "code", null, 0, 1, PenaltyAssessment.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getPenaltyAssessment_Description(), ecorePackage.getEString(), "description", null, 0, 1, PenaltyAssessment.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getPenaltyAssessment_Assessment(), ecorePackage.getEInt(), "assessment", null, 0, 1, PenaltyAssessment.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getPenaltyAssessment_Assessment(), ecorePackage.getEInt(), "assessment", "0", 0, 1, PenaltyAssessment.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		// Initialize enums and add enum literals
 		initEEnum(resultsVersionEEnum, ResultsVersion.class, "ResultsVersion");

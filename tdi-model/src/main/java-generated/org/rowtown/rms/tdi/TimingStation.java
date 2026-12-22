@@ -133,6 +133,7 @@ public interface TimingStation extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Version Id</b></em>' attribute.
+	 * The default value is <code>"Primary"</code>.
 	 * The literals are from the enumeration {@link org.rowtown.rms.tdi.ResultsVersion}.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -140,7 +141,7 @@ public interface TimingStation extends EObject {
 	 * @see org.rowtown.rms.tdi.ResultsVersion
 	 * @see #setVersionId(ResultsVersion)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingStation_VersionId()
-	 * @model
+	 * @model default="Primary"
 	 * @generated
 	 */
 	ResultsVersion getVersionId();
@@ -158,6 +159,7 @@ public interface TimingStation extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Position</b></em>' attribute.
+	 * The default value is <code>"start"</code>.
 	 * The literals are from the enumeration {@link org.rowtown.rms.tdi.MilestonePosition}.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -165,7 +167,7 @@ public interface TimingStation extends EObject {
 	 * @see org.rowtown.rms.tdi.MilestonePosition
 	 * @see #setPosition(MilestonePosition)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingStation_Position()
-	 * @model required="true"
+	 * @model default="start" required="true"
 	 * @generated
 	 */
 	MilestonePosition getPosition();
@@ -183,12 +185,13 @@ public interface TimingStation extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Progress Distance</b></em>' attribute.
+	 * The default value is <code>"0.0"</code>.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Progress Distance</em>' attribute.
 	 * @see #setProgressDistance(double)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingStation_ProgressDistance()
-	 * @model required="true"
+	 * @model default="0.0" required="true"
 	 * @generated
 	 */
 	double getProgressDistance();

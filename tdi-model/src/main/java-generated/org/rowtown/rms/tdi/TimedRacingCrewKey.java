@@ -22,12 +22,13 @@ package org.rowtown.rms.tdi;
 public interface TimedRacingCrewKey extends TimedRaceKey {
 	/**
 	 * Returns the value of the '<em><b>Lane Or Bow Number</b></em>' attribute.
+	 * The default value is <code>"0"</code>.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Lane Or Bow Number</em>' attribute.
 	 * @see #setLaneOrBowNumber(int)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimedRacingCrewKey_LaneOrBowNumber()
-	 * @model
+	 * @model default="0"
 	 * @generated
 	 */
 	int getLaneOrBowNumber();

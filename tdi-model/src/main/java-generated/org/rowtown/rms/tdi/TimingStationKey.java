@@ -22,6 +22,7 @@ package org.rowtown.rms.tdi;
 public interface TimingStationKey extends TimingMilestoneKey {
 	/**
 	 * Returns the value of the '<em><b>Version Id</b></em>' attribute.
+	 * The default value is <code>"Primary"</code>.
 	 * The literals are from the enumeration {@link org.rowtown.rms.tdi.ResultsVersion}.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -29,7 +30,7 @@ public interface TimingStationKey extends TimingMilestoneKey {
 	 * @see org.rowtown.rms.tdi.ResultsVersion
 	 * @see #setVersionId(ResultsVersion)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getTimingStationKey_VersionId()
-	 * @model
+	 * @model default="Primary"
 	 * @generated
 	 */
 	ResultsVersion getVersionId();

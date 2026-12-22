@@ -258,6 +258,15 @@ public class TimingRaceImpl extends MinimalEObjectImpl.Container implements Timi
 	protected TimingMethod timingMethod = TIMING_METHOD_EDEFAULT;
 
 	/**
+	 * This is true if the Timing Method attribute has been set.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	protected boolean timingMethodESet;
+
+	/**
 	 * The default value of the '{@link #getStatus() <em>Status</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -599,8 +608,35 @@ public class TimingRaceImpl extends MinimalEObjectImpl.Container implements Timi
 	public void setTimingMethod(TimingMethod newTimingMethod) {
 		TimingMethod oldTimingMethod = timingMethod;
 		timingMethod = newTimingMethod == null ? TIMING_METHOD_EDEFAULT : newTimingMethod;
+		boolean oldTimingMethodESet = timingMethodESet;
+		timingMethodESet = true;
 		if (eNotificationRequired())
-			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.TIMING_RACE__TIMING_METHOD, oldTimingMethod, timingMethod));
+			eNotify(new ENotificationImpl(this, Notification.SET, TimingDataInterchangePackage.TIMING_RACE__TIMING_METHOD, oldTimingMethod, timingMethod, !oldTimingMethodESet));
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public void unsetTimingMethod() {
+		TimingMethod oldTimingMethod = timingMethod;
+		boolean oldTimingMethodESet = timingMethodESet;
+		timingMethod = TIMING_METHOD_EDEFAULT;
+		timingMethodESet = false;
+		if (eNotificationRequired())
+			eNotify(new ENotificationImpl(this, Notification.UNSET, TimingDataInterchangePackage.TIMING_RACE__TIMING_METHOD, oldTimingMethod, TIMING_METHOD_EDEFAULT, oldTimingMethodESet));
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public boolean isSetTimingMethod() {
+		return timingMethodESet;
 	}
 
 	/**
@@ -924,7 +960,7 @@ public class TimingRaceImpl extends MinimalEObjectImpl.Container implements Timi
 				unsetWinningTime();
 				return;
 			case TimingDataInterchangePackage.TIMING_RACE__TIMING_METHOD:
-				setTimingMethod(TIMING_METHOD_EDEFAULT);
+				unsetTimingMethod();
 				return;
 			case TimingDataInterchangePackage.TIMING_RACE__STATUS:
 				setStatus(STATUS_EDEFAULT);
@@ -972,7 +1008,7 @@ public class TimingRaceImpl extends MinimalEObjectImpl.Container implements Timi
 			case TimingDataInterchangePackage.TIMING_RACE__WINNING_TIME:
 				return isSetWinningTime();
 			case TimingDataInterchangePackage.TIMING_RACE__TIMING_METHOD:
-				return timingMethod != TIMING_METHOD_EDEFAULT;
+				return isSetTimingMethod();
 			case TimingDataInterchangePackage.TIMING_RACE__STATUS:
 				return status != STATUS_EDEFAULT;
 			case TimingDataInterchangePackage.TIMING_RACE__SHELL_TYPE:
@@ -1014,7 +1050,7 @@ public class TimingRaceImpl extends MinimalEObjectImpl.Container implements Timi
 		result.append(", winningTime: ");
 		if (winningTimeESet) result.append(winningTime); else result.append("<unset>");
 		result.append(", timingMethod: ");
-		result.append(timingMethod);
+		if (timingMethodESet) result.append(timingMethod); else result.append("<unset>");
 		result.append(", status: ");
 		result.append(status);
 		result.append(", shellType: ");

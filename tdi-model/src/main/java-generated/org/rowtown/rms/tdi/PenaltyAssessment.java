@@ -118,12 +118,13 @@ public interface PenaltyAssessment extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Assessment</b></em>' attribute.
+	 * The default value is <code>"0"</code>.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Assessment</em>' attribute.
 	 * @see #setAssessment(int)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getPenaltyAssessment_Assessment()
-	 * @model
+	 * @model default="0"
 	 * @generated
 	 */
 	int getAssessment();

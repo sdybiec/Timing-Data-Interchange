@@ -23,12 +23,13 @@ import org.eclipse.emf.ecore.EObject;
 public interface CrewIdentifier extends EObject {
 	/**
 	 * Returns the value of the '<em><b>Id</b></em>' attribute.
+	 * The default value is <code>"0"</code>.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Id</em>' attribute.
 	 * @see #setId(int)
 	 * @see org.rowtown.rms.tdi.TimingDataInterchangePackage#getCrewIdentifier_Id()
-	 * @model
+	 * @model default="0"
 	 * @generated
 	 */
 	int getId();
